@@ -181,8 +181,26 @@ html:has(#viewer[open]) { overflow:hidden }
 .schedule-grid strong { display:block; font-variant-numeric:tabular-nums; font-size:.9rem; color:var(--teal); margin-bottom:5px }
 .schedule-grid span,.schedule-choice,.schedule-reserve,.source-card p,.alternative-card p:not(.type,.subtle,.no-photo) { color:#304b49; font-size:.94rem }
 .schedule-choice,.schedule-reserve { margin-top:16px }
-.schedule-reserve,.road-alert,.point-note.alert-note { color:#634621; border:1px solid #ebd8b2; background:#fff5df }
-.schedule-reserve,.point-note.alert-note { padding:14px 16px; border-radius:12px }
+.schedule-reserve,.road-alert { color:#634621; border:1px solid #ebd8b2; background:#fff5df }
+.schedule-reserve { padding:14px 16px; border-radius:12px }
+.risk-overview { padding:clamp(16px,3vw,26px); border:1px solid #edc2bd; background:#fffafa; border-radius:var(--radius); margin-top:24px }
+.risk-overview h3,.risk-list h3 { display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 16px; font-size:1.14rem }
+.risk-overview small,.risk-list small { color:var(--muted); font-size:.82rem; font-weight:500 }
+.risk-overview p { margin-top:8px; max-width:92ch; font-size:.94rem }
+.risk-overview nav,.risk-list>div { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr)); gap:9px; margin-top:14px }
+.risk-overview nav a { background:#fff; color:#912127; border:1px solid #edc2bd; border-radius:10px; padding:11px; text-align:center; font-size:.9rem; font-weight:650 }
+.risk-list { margin-bottom:24px }
+.risk-red { --risk-ink:#841c25; --risk-edge:#bf2835; --risk-bg:#ffefee }
+.risk-check { --risk-ink:#714707; --risk-edge:#bf7810; --risk-bg:#fff4dc }
+.road-risk,.risk-list a { color:var(--risk-ink); background:var(--risk-bg); border-left:4px solid var(--risk-edge); border-radius:10px; padding:12px 15px; font-size:.94rem }
+.risk-list a { text-decoration:none; font-weight:500 }
+.risk-list a b { display:block; font-size:.8rem; margin-bottom:2px }
+.risk-list a:hover,.risk-overview nav a:hover { text-decoration:underline }
+.road-risk { margin-bottom:10px; break-inside:avoid }
+.road-risk p { margin:4px 0 7px }
+.road-risk div { display:flex; flex-wrap:wrap; gap:4px 16px; font-size:.82rem }
+.road-risk a { color:inherit; text-decoration:underline; text-underline-offset:2px; padding:3px 0 }
+.checkpoint:target .road-risk { outline:2px solid var(--risk-edge); outline-offset:1px }
 .alternative-card,.poi-card { padding:18px; background:#eaf3ef; border-radius:16px; border:1px solid #d3e5dd }
 .alternative-card:only-child { grid-column:1/-1; display:flow-root }
 .alternative-card h4,.poi-card h4 { margin-bottom:10px }

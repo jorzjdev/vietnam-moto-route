@@ -676,5 +676,256 @@
       "related_visits": []
     }
   ],
-  "priority_note": "Субъективная оценка показывает, стоит ли выделить время на осмотр в этот день. На старте и финише оцениваем прогулку по городу. Поэтому вечером и утром у одного города могут быть разные оценки."
+  "priority_note": "Субъективная оценка показывает, стоит ли выделить время на осмотр в этот день. На старте и финише оцениваем прогулку по городу. Поэтому вечером и утром у одного города могут быть разные оценки.",
+  "road_review": {
+    "date": "23.12.2026",
+    "legend": {
+      "ban": "Запрет",
+      "stop": "Без проверки не ехать",
+      "check": "Уточнить на месте"
+    },
+    "note": "Красным отмечены запреты и участки, где сначала нужно подтвердить проезд. Жёлтым — места, требующие внимания. Отсутствие отметки не гарантирует проезд. На мотоцикле нельзя выезжать на автомагистрали (cao tốc).",
+    "weather": "25–26 декабря в Дананге и на востоке провинций от Quảng Ngãi до Gia Lai прогнозируют сильные ливни. Проверьте предупреждения о паводках и оползнях перед выездом.",
+    "forecast": "https://nretc.gov.vn/ban-tin-du-bao-canh-bao-xu-the-thoi-tiet-tren-dat-lien-thoi-han-den-10-ngay-tu-dem-22-12-den-ngay-01-01-22-12-2026-0230/",
+    "items": [
+      {
+        "day": 1,
+        "point": 2,
+        "level": "ban",
+        "title": "Выезд из Хошимина",
+        "text": "Оставайтесь на обычных улицах и разрешённых полосах QL1. Не въезжайте на CT01. Если едете через узел Vũng Tàu у Biên Hòa, проверьте указатели xe máy перед эстакадой.",
+        "sources": [
+          {
+            "label": "Закон 55/VBHN · 23.03.2026",
+            "url": "https://vanban.chinhphu.vn/?docid=217295&pageid=27160"
+          },
+          {
+            "label": "Vũng Tàu · 03.09.2020",
+            "url": "https://tuoitre.vn/nld/thoi-su/cam-xe-may-qua-cau-vuot-nga-tu-vung-tau-20200903181744728.htm"
+          }
+        ]
+      },
+      {
+        "day": 1,
+        "point": 6,
+        "level": "check",
+        "title": "Подъём на Bảo Lộc",
+        "text": "Полиция усилила патрули на время фестиваля. Проверьте видимость и заторы до подъёма. С пассажиром или грузом лучше запланировать здесь ночёвку.",
+        "sources": [
+          {
+            "label": "МВД · 21.12.2026",
+            "url": "https://www.mps.gov.vn/bai-viet/chu-dong-giu-thong-suot-deo-bao-loc-trong-dip-festival-hoa-da-lat-1797813871"
+          }
+        ]
+      },
+      {
+        "day": 1,
+        "point": 9,
+        "level": "ban",
+        "title": "Liên Nghĩa → Nam Ban",
+        "text": "Выбирайте обычную QL27 и поворот у Cửa Rừng на ĐT725. На скоростную Liên Khương – Prenn мотоциклам нельзя. Точный съезд в GPX не задан.",
+        "sources": [
+          {
+            "label": "Закон 55/VBHN · 23.03.2026",
+            "url": "https://vanban.chinhphu.vn/?docid=217295&pageid=27160"
+          },
+          {
+            "url": "https://lamdong.gov.vn/sites/dilinh/Shared%20Documents/file/Phan%20luong%20deo%20Mimosa.pdf#page=2",
+            "label": "Lâm Đồng · 18.11.2025"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "point": 3,
+        "level": "stop",
+        "title": "Khánh Lê · QL27C",
+        "text": "С 18:00 до 05:00 проезд запрещён всем. 21 декабря камнепад на км 53 перекрыл дорогу даже без дождя. Проезд восстановили к 16:45. Перед выездом из Далата подтвердите открытие до Khánh Vĩnh. В туман, ливень или при новых обвалах отложите спуск.",
+        "sources": [
+          {
+            "label": "VietNamNet · 21.12.2026",
+            "url": "https://vietnamnet.vn/khanh-hoa-khoi-da-nang-ca-chuc-tan-bat-ngo-roi-xuong-deo-khanh-le-2587226.html"
+          },
+          {
+            "label": "VTV · 22.12.2026",
+            "url": "https://vtv.vn/nhieu-tang-da-lon-roi-xuong-mat-duong-deo-khanh-le-100261222103115714.htm"
+          },
+          {
+            "label": "VOV · 18.12.2026",
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-ngay-18-12-cam-xe-qua-deo-khanh-le-tu-18h-den-5h-sang-hom-sau-d57761.html"
+          },
+          {
+            "label": "Полиция · 0258 382 2116",
+            "url": "https://congan.khanhhoa.gov.vn/vi/phong-canh-sat-giao-thong-cong-khai-so-dien-thoai-de-tiep-nhan-va-xu-ly-kip-thoi-cac-phan-anh-cua"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "point": 11,
+        "level": "ban",
+        "title": "Тоннель Cổ Mã",
+        "text": "На скутере в тоннель нельзя. До развилки подтвердите проезд по старому перевалу до Đại Lãnh. При закрытии остановитесь.",
+        "sources": [
+          {
+            "label": "VTV9 · 19.03.2026",
+            "url": "https://vtv9.vtv.vn/alo-v9-1932026-nguy-co-mat-an-toan-do-thieu-he-thong-chieu-sang"
+          },
+          {
+            "label": "Đại Lãnh · 08.2026",
+            "url": "https://baokhanhhoa.vn/tin-top/202608/xa-dai-lanh-chu-dong-ung-pho-thien-tai-nam-2026-d870e9c/"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "point": 13,
+        "level": "ban",
+        "title": "Тоннель Đèo Cả",
+        "text": "Нужен открытый старый перевал с поворотом к Vũng Rô. В тоннель своим ходом нельзя. У Hảo Sơn часть старой QL1 ведёт на автомагистраль, а местный объезд затапливало. Перевозку скутеров через тоннель на эти даты подтвердить не удалось.",
+        "sources": [
+          {
+            "label": "Phú Yên · 07.02.2018",
+            "url": "https://phuyen.baodaklak.vn/141/195618/trung-chuyen-xe-may-qua-ham-duong-bo-deo-ca.html"
+          },
+          {
+            "label": "Đắk Lắk · 07.07.2026",
+            "url": "https://baodaklak.vn/kinh-te/202607/bat-cap-duong-gom-cao-toc-qua-thon-hao-sonxa-hoa-xuan-deb780c/"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "point": 3,
+        "level": "check",
+        "title": "Подъезд к Gành Đá Đĩa",
+        "text": "На ĐT649 у Phú Lương обнаружили глубокие выбоины и просадки. Завершение ремонта не подтверждено. Если вода скрывает покрытие, пропустите заезд.",
+        "sources": [
+          {
+            "label": "Tuổi Trẻ · 15.10.2026",
+            "url": "https://tuoitre.vn/duong-dt649-vao-danh-thang-ganh-da-dia-thanh-bay-o-voi-sau-mua-trach-nhiem-cua-ai-100261015173730216.htm"
+          },
+          {
+            "label": "Совет провинции · 26.10.2026",
+            "url": "https://dbnd.daklak.gov.vn/thuong-truc-hdnd-tinh-khao-sat-cac-cong-trinh-giao-thong-trong-diem-khu-vuc-phia-dong-tinh-5966.html"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "point": 5,
+        "level": "stop",
+        "title": "Развилка на Cù Mông",
+        "text": "Из Sông Cầu выбирайте обычную QL1D через Xuân Hải и Bãi Rạng. Исключите тоннель Cù Mông и скоростные подъезды. При блокировке QL1D запросите у полиции маршрут для xe máy.",
+        "sources": [
+          {
+            "label": "Минстрой · 16.12.2026",
+            "url": "https://dangcongsan.vn/boxaydung/tin-tuc-hoat-dong/bo-truong-tran-hong-minh-day-nhanh-tien-do-tinh-ky-phuong-an-thu-phi-ham-cu-mong.html"
+          },
+          {
+            "label": "Закон 55/VBHN · 23.03.2026",
+            "url": "https://vanban.chinhphu.vn/?docid=217295&pageid=27160"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "point": 7,
+        "level": "check",
+        "title": "QL1D у Quy Nhơn",
+        "text": "У Avani был оползень, на южном въезде позже стояла вода. К 30 ноября движение в основном восстановили. В дождь уточните проезд до выезда из Sông Cầu.",
+        "sources": [
+          {
+            "label": "Полиция Gia Lai · 11.11.2026",
+            "url": "https://congan.gialai.gov.vn/vi/news/trien-khai-cong-tac/cong-an-phuong-quy-nhon-nam-khan-truong-ung-pho-khac-phuc-su-co-sat-lo-tren-tuyen-quoc-lo-1d-16087.html"
+          },
+          {
+            "label": "Дорожная служба · 30.11.2026",
+            "url": "https://drvn.gov.vn/tin-tuc/hoat-dong-nganh-duong-bo/cuc-duong-bo-viet-nam-don-doc-ung-pho-khac-phuc-thiet-hai-do-mua-lu-tai-nam-trung-bo.html"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "point": 9,
+        "level": "stop",
+        "title": "Cát Tiến → Đề Gi",
+        "text": "До выезда из Quy Nhơn проверьте три перевала ĐT639 — Vĩnh Hội, Tân Thanh и Chánh Oai. Здесь падали камни. Если проезд не подтвердят, откажитесь от береговой ветки и уточните выход на обычную QL1.",
+        "sources": [
+          {
+            "label": "Gia Lai · 31.10.2026",
+            "url": "https://gialai.dcs.vn/kinh-te/-/view-content/666543/can-som-gia-co-mai-taluy-tai-cac-deo-tren-tuyen-duong-ven-bien-cat-tien"
+          },
+          {
+            "label": "Служба ЧС · 04.12.2026",
+            "url": "https://pcttgialai.gov.vn/phong-chong-thien-tai-va-tkcn/bao-cao-tuan-so-143-bc-vptt-pctt-tu-ngay-28-11-den-ngay-04-12-2026-13708.html"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "point": 10,
+        "level": "stop",
+        "title": "Đề Gi → Bồng Sơn",
+        "text": "На объезде моста Công Lương 30 ноября было 20–40 см воды. Открытие Lộ Diêu не гарантирует сквозного проезда. Уточните состояние моста и объезда. Запасной выход к QL1 через Chợ Gồm по старой ĐT633 тоже требует проверки. Новая дорога к порту строится. На причал не заезжайте.",
+        "sources": [
+          {
+            "label": "Дорожная служба · 30.11.2026",
+            "url": "https://drvn.gov.vn/tin-tuc/hoat-dong-nganh-duong-bo/cuc-duong-bo-viet-nam-don-doc-ung-pho-khac-phuc-thiet-hai-do-mua-lu-tai-nam-trung-bo.html"
+          },
+          {
+            "label": "Báo Xây dựng · 20.12.2026",
+            "url": "https://www.vietnam.vn/gia-lai-tap-trung-nguon-luc-day-tien-do-du-an-duong-ket-noi-cang-de-gi"
+          },
+          {
+            "label": "Схема ĐT633 · 2020",
+            "url": "https://vbpl.vn/FileData/TW/Lists/vbpq/Attachments/145430/VanBanGoc_32.2020.NQ.pdf#page=7"
+          },
+          {
+            "url": "https://vnexpress.net/deo-lo-dieu-ven-bien-gia-lai-thong-xe-5132715.html",
+            "label": "Lộ Diêu · 15.10.2026"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "point": 5,
+        "level": "check",
+        "title": "Núi Thành → Tam Thanh",
+        "text": "На южной части Võ Chí Công продолжаются работы. Если нет подтверждённого проезда, оставайтесь на обычной QL1 в сторону Tam Kỳ. Избегайте съездов на CT01.",
+        "sources": [
+          {
+            "label": "Đà Nẵng · 21.12.2026",
+            "url": "https://baodanang.vn/thao-go-vuong-mac-day-nhanh-giai-phong-mat-bang-cac-du-an-giao-thong-3362325.html"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "point": 7,
+        "level": "ban",
+        "title": "Старый Хойан",
+        "text": "Если заезжаете от Cửa Đại, оставьте скутеры снаружи пешеходной зоны. Зимнее ограничение в центре действует с 09:00 до 21:00, на Phan Châu Trinh с 17:30 до 21:00.",
+        "sources": [
+          {
+            "label": "Центр наследия · 26.01.2026",
+            "url": "https://hoianheritage.net/index.php/vi/news/Tin-tuc-su-kien/thong-bao-ve-hoat-dong-tham-quan-khu-pho-co-hoi-an-1711.html"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "point": 8,
+        "level": "ban",
+        "title": "Набережная Bạch Đằng",
+        "text": "С 25.12.2026 по 07.01.2027 вся проезжая часть от Bình Minh 10 до парка APEC занята фестивалем. Выберите подъезд к отелю вне этого отрезка, к реке идите пешком.",
+        "sources": [
+          {
+            "label": "Турцентр Дананга · 22.12.2026",
+            "url": "https://danangfantasticity.com/en/tin-tuc/thong-bao-khu-vuc-tam-dung-luu-thong-phuc-vu-le-hoi-chao-nam-moi-da-nang-2027"
+          }
+        ]
+      }
+    ]
+  }
 }
