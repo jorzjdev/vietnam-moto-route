@@ -12,3 +12,6 @@ footer{background:#173a30;color:#c5d5c9;padding:22px max(26px,calc((100% - var(-
 @media(max-width:345px){.hero-stats strong{font-size:1.09rem}.overview-grid{grid-template-columns:1fr}.overview-image img{height:150px}.topbar nav a{padding:7px 8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.topbar,.hero-button,.map-links,.action-list,.day-bottom,footer,#toast{display:none!important}.hero{background:white;color:black}.hero h1 span,.hero .eyebrow,.hero-lead,.hero-date,.hero-stats span{color:black}.hero-inner{display:block;padding:10px 0}.hero-photo img{height:140px}.content-wrap{max-width:none;padding:0}.day-layout{display:block}.side{position:static;max-height:none;overflow:visible}.side .map-card img{height:200px}.source-card{break-inside:avoid}.point-body,.poi-card,.overview-card{break-inside:avoid}.day{break-before:page}.overview-layout{display:block}.overview-map img{height:230px}.credits{grid-template-columns:1fr}.notice{background:white}}
+
+/* Supplemental place descriptions */
+.place-description{margin:.45rem 0 .35rem;line-height:1.55}.place-source{font-size:.78rem;margin:.15rem 0 .65rem;overflow-wrap:anywhere}.place-source a{text-decoration:underline;text-underline-offset:2px}.point-text .no-photo{margin:.6rem 0 .1rem;font-size:.78rem;line-height:1.4;color:#596960}

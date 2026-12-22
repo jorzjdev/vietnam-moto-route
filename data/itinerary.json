@@ -41,7 +41,14 @@
           "note": "",
           "warning": false,
           "photo": "hcmc",
-          "distance_from_previous": null
+          "distance_from_previous": null,
+          "place_description": "Крупнейший южный мегаполис, исторически известный как Сайгон. Начало маршрута в центральной части города.",
+          "description_sources": [
+            {
+              "label": "Vietnam Tourism",
+              "url": "https://vietnam.travel/place-to-go/southeastern-vietnam/ho-chi-minh-city/"
+            }
+          ]
         },
         {
           "number": 2,
@@ -60,8 +67,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 25.267859415123894
+          "photo": "bien-hoa",
+          "distance_from_previous": 25.267859415123894,
+          "place_description": "Городской и промышленный центр на реке Đồng Nai к северо-востоку от Хошимина. Контрольная точка на пути из агломерации к QL20.",
+          "description_sources": [
+            {
+              "label": "Báo Đồng Nai",
+              "url": "https://baodongnai.com.vn/english/business/202601/developing-riverfront-space-for-bien-hoa-urban-area-fae1439/"
+            }
+          ]
         },
         {
           "number": 3,
@@ -80,8 +94,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 32.22059523647693
+          "photo": "dau-giay",
+          "distance_from_previous": 32.22059523647693,
+          "place_description": "Транспортный узел: именно здесь QL20, ведущая к горному плато, соединяется с QL1.",
+          "description_sources": [
+            {
+              "label": "Перечень национальных дорог (Đắk Lắk)",
+              "url": "https://daklak.gov.vn/documents/10181/4054323/201609-Phu_luc_10_QL_chinh_yeu_phia_Nam__17_.pdf?version=1.0#page=2"
+            }
+          ]
         },
         {
           "number": 4,
@@ -100,8 +121,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 35.03430015823202
+          "photo": "dinh-quan",
+          "distance_from_previous": 35.03430015823202,
+          "place_description": "Населённый пункт у QL20, известный гранитными глыбами Đá Ba Chồng — природным памятником.",
+          "description_sources": [
+            {
+              "label": "Национальное управление туризма",
+              "url": "https://vietnamtourism.gov.vn/post/65598"
+            }
+          ]
         },
         {
           "number": 5,
@@ -121,7 +149,15 @@
           "note": "",
           "warning": false,
           "photo": null,
-          "distance_from_previous": 29.32079414609751
+          "distance_from_previous": 29.32079414609751,
+          "place_description": "Район на QL20 у лесной рекреационной зоны Madagui; природный парк — отдельная остановка, не сама контрольная метка.",
+          "description_sources": [
+            {
+              "label": "Туристический портал Далата",
+              "url": "https://dalat.vn/vi/madaguiforestres"
+            }
+          ],
+          "photo_gap": "Не найден проверенный вид самого населённого пункта; найденный снимок с мероприятия показывает только руки и канат."
         },
         {
           "number": 6,
@@ -141,7 +177,14 @@
           "note": "",
           "warning": false,
           "photo": "bao-loc",
-          "distance_from_previous": 30.95263583965344
+          "distance_from_previous": 30.95263583965344,
+          "place_description": "Горный город на юге Lâm Đồng, известный выращиванием чая и кофе.",
+          "description_sources": [
+            {
+              "label": "Администрация Lâm Đồng, туристический бюллетень",
+              "url": "https://lamdong.gov.vn/sites/stttt/phongbcxb/thong-tin-doi-ngoai/ban-tin-thong-tin-doi-ngoai/FileView/ruot%20thong%20tin%20doi%20ngoai%20%28hoan%20chinh%2019-3-2020%29-min.pdf#page=42"
+            }
+          ]
         },
         {
           "number": 7,
@@ -160,8 +203,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 33.637913846778616
+          "photo": "di-linh",
+          "distance_from_previous": 33.637913846778616,
+          "place_description": "Поселение на одноимённом высокогорном плато, где выращивают кофе.",
+          "description_sources": [
+            {
+              "label": "Origin Vietnam — справочник Di Linh",
+              "url": "https://www.originvietnam.com/destinations/di-linh/"
+            }
+          ]
         },
         {
           "number": 8,
@@ -180,8 +230,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 36.98025598541173
+          "photo": "lien-nghia",
+          "distance_from_previous": 36.98025598541173,
+          "place_description": "Населённый пункт в районе Đức Trọng; контрольный ориентир перед уходом маршрута в сторону Nam Ban.",
+          "description_sources": [
+            {
+              "label": "Mapcarta — Liên Nghĩa",
+              "url": "https://mapcarta.com/N12925900846"
+            }
+          ]
         },
         {
           "number": 9,
@@ -200,8 +257,15 @@
           "gpx_ru": "Через QL27 и развязку Cửa Rừng; не использовать скоростную Liên Khương. Контрольная точка населённого пункта.",
           "note": "Обычная QL27/DT725. Не въезд на скоростную дорогу Liên Khương–Prenn.",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 9.404870439266332
+          "photo": "nam-ban",
+          "distance_from_previous": 9.404870439266332,
+          "place_description": "Поселение в районе Lâm Hà. Рядом находятся пагода Linh Ẩn и водопад Thác Voi.",
+          "description_sources": [
+            {
+              "label": "Dalat Tour — Linh An",
+              "url": "https://dalat-tour.com/news/linh-an-pagoda-dalat-21"
+            }
+          ]
         },
         {
           "number": 10,
@@ -221,7 +285,15 @@
           "note": "",
           "warning": false,
           "photo": null,
-          "distance_from_previous": 10.37640114612623
+          "distance_from_previous": 10.37640114612623,
+          "place_description": "Район к западу от Далата, где выращивают кофе, в том числе местные фермеры K’Ho.",
+          "description_sources": [
+            {
+              "label": "Báo Lâm Đồng",
+              "url": "https://en.baolamdong.vn/ta-nung-farmers-join-forces-for-sustainable-coffee-production-421280.html"
+            }
+          ],
+          "photo_gap": "Найден снимок статуи, но не вид местности; права на скульптуру не проверены."
         },
         {
           "number": 11,
@@ -241,7 +313,14 @@
           "note": "",
           "warning": false,
           "photo": "dalat",
-          "distance_from_previous": 9.009168034962125
+          "distance_from_previous": 9.009168034962125,
+          "place_description": "Высокогорный город с озером Xuân Hương и умеренным по местным меркам климатом; место ночёвки.",
+          "description_sources": [
+            {
+              "label": "Vietnam Tourism",
+              "url": "https://vietnam.travel/place-to-go/south-central-coast-central-highlands/dalat/"
+            }
+          ]
         }
       ],
       "pois": [
@@ -267,7 +346,15 @@
           "anchor": 5,
           "distance_to_anchor": 7.226993073282216,
           "distance_from_previous_poi": null,
-          "photo": null
+          "photo": null,
+          "place_description": "Лесной туристический комплекс на QL20 с прогулочными маршрутами.",
+          "description_sources": [
+            {
+              "label": "Туристический портал Далата",
+              "url": "https://dalat.vn/vi/madaguiforestres"
+            }
+          ],
+          "photo_gap": "Не найдено подтверждённое открытое фото лесного комплекса."
         },
         {
           "name": "Водопад Dambri (опционально)",
@@ -291,7 +378,14 @@
           "anchor": 6,
           "distance_to_anchor": 13.245228851889761,
           "distance_from_previous_poi": 30.232070938807393,
-          "photo": "dambri"
+          "photo": "dambri",
+          "place_description": "Лесной каскад в окрестностях Bảo Lộc — отдельный природный объект.",
+          "description_sources": [
+            {
+              "label": "Туристический портал Далата — Dambri",
+              "url": "https://dalat.vn/en/thacdambri"
+            }
+          ]
         },
         {
           "name": "Bảo Lộc — чайный и кофейный регион",
@@ -311,7 +405,15 @@
           "anchor": 6,
           "distance_to_anchor": 0.0,
           "distance_from_previous_poi": 13.245228851889761,
-          "photo": null
+          "photo": null,
+          "place_description": "Окрестности Bảo Lộc известны выращиванием чая и кофе; конкретное хозяйство в исходнике не задано.",
+          "description_sources": [
+            {
+              "label": "Администрация Lâm Đồng, туристический бюллетень",
+              "url": "https://lamdong.gov.vn/sites/stttt/phongbcxb/thong-tin-doi-ngoai/ban-tin-thong-tin-doi-ngoai/FileView/ruot%20thong%20tin%20doi%20ngoai%20%28hoan%20chinh%2019-3-2020%29-min.pdf#page=42"
+            }
+          ],
+          "photo_gap": "Не найдено подтверждённое фото местной чайной или кофейной плантации; городской парк — не плантация."
         },
         {
           "name": "Nam Ban — пагода Linh Ẩn / водопад Thác Voi",
@@ -335,7 +437,18 @@
           "anchor": 9,
           "distance_to_anchor": 0.0,
           "distance_from_previous_poi": 70.1637774765189,
-          "photo": "elephant"
+          "photo": "elephant",
+          "place_description": "Пагода Linh Ẩn находится близ водопада Thác Voi. Региональная пресса сообщала о закрытии водопада для посещения; проверяй доступ отдельно.",
+          "description_sources": [
+            {
+              "label": "Dalat Tour — Linh An",
+              "url": "https://dalat-tour.com/news/linh-an-pagoda-dalat-21"
+            },
+            {
+              "label": "Báo Lâm Đồng — ограничения посещения водопада",
+              "url": "https://en.baolamdong.vn/elephant-waterfall-how-much-longer-will-it-remain-closed-464482.html"
+            }
+          ]
         },
         {
           "name": "Tà Nung — горные пейзажи",
@@ -355,7 +468,15 @@
           "anchor": 10,
           "distance_to_anchor": 0.0,
           "distance_from_previous_poi": 10.37640114612623,
-          "photo": null
+          "photo": null,
+          "place_description": "Кофейные хозяйства и горные склоны в районе Tà Nung; конкретная смотровая площадка не задана.",
+          "description_sources": [
+            {
+              "label": "Báo Lâm Đồng",
+              "url": "https://en.baolamdong.vn/ta-nung-farmers-join-forces-for-sustainable-coffee-production-421280.html"
+            }
+          ],
+          "photo_gap": "Не найден проверенный вид горных панорам именно Tà Nung."
         }
       ],
       "color": "#c69038",
@@ -409,8 +530,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": null
+          "photo": "dalat",
+          "distance_from_previous": null,
+          "place_description": "Начало горного этапа: выезд из Далата, города вокруг озера Xuân Hương.",
+          "description_sources": [
+            {
+              "label": "Vietnam Tourism",
+              "url": "https://vietnam.travel/place-to-go/south-central-coast-central-highlands/dalat/"
+            }
+          ]
         },
         {
           "number": 2,
@@ -429,8 +557,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 7.530630060551022
+          "photo": "lac-duong",
+          "distance_from_previous": 7.530630060551022,
+          "place_description": "Район у подножия горного массива Langbiang к северу от Далата.",
+          "description_sources": [
+            {
+              "label": "Туристический портал Далата — Langbiang",
+              "url": "https://dalat.vn/vi/langbiang"
+            }
+          ]
         },
         {
           "number": 3,
@@ -450,7 +585,14 @@
           "note": "Проверить открытие до выезда. Последнее сообщение 18.12.2026: 05:00–18:00. При сильном дожде/тумане/оползнях отложить проезд.",
           "warning": true,
           "photo": "kh-le",
-          "distance_from_previous": 38.00634252415196
+          "distance_from_previous": 38.00634252415196,
+          "place_description": "Горный перевал на QL27C, связывающей высокогорье Далата с побережьем в направлении Нячанга.",
+          "description_sources": [
+            {
+              "label": "GoVietnam Travel",
+              "url": "https://govietnam.travel/en/destination/khanh-le-mountain-pass-en/"
+            }
+          ]
         },
         {
           "number": 4,
@@ -469,8 +611,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 19.8521055256118
+          "photo": "khanh-vinh",
+          "distance_from_previous": 19.8521055256118,
+          "place_description": "Горный район в верховьях реки Cái, с лесами и речными долинами.",
+          "description_sources": [
+            {
+              "label": "Туристический портал Khánh Hòa",
+              "url": "https://dulich.khanhhoa.gov.vn/en/introduce/administrative-units/khanh-vinh-district.html"
+            }
+          ]
         },
         {
           "number": 5,
@@ -490,7 +639,15 @@
           "note": "",
           "warning": false,
           "photo": null,
-          "distance_from_previous": 8.885960792165971
+          "distance_from_previous": 8.885960792165971,
+          "place_description": "Населённый пункт Khánh Hòa на восточной части горного этапа. Метка из V4 — дорожный ориентир QL27C.",
+          "description_sources": [
+            {
+              "label": "Правительственный портал — перечень населённых пунктов",
+              "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1667-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-khanh-hoa-nam-2025-119250616200424907.htm"
+            }
+          ],
+          "photo_gap": "Поиск даёт преимущественно одноимённый дворец в Хюэ, это другое место."
         },
         {
           "number": 6,
@@ -509,8 +666,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 12.703856067864544
+          "photo": "dien-khanh",
+          "distance_from_previous": 12.703856067864544,
+          "place_description": "Исторический населённый пункт, известный цитаделью Diên Khánh с сохранившимися воротами.",
+          "description_sources": [
+            {
+              "label": "Портал наследия Khánh Hòa",
+              "url": "https://bddt.disanvanhoa.khanhhoa.vn/en-us/cultural-heritage/dien-khanh-citadel"
+            }
+          ]
         },
         {
           "number": 7,
@@ -529,8 +693,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 13.779243519908055
+          "photo": "luong-son",
+          "distance_from_previous": 13.779243519908055,
+          "place_description": "Район севернее Нячанга; здесь расположена железнодорожная станция Lương Sơn.",
+          "description_sources": [
+            {
+              "label": "Vexere — станция Lương Sơn",
+              "url": "https://vexere.com/vn/ve-tau-hoa/ga-luong-son.vi"
+            }
+          ]
         },
         {
           "number": 8,
@@ -550,7 +721,15 @@
           "note": "",
           "warning": false,
           "photo": null,
-          "distance_from_previous": 7.556063045916177
+          "distance_from_previous": 7.556063045916177,
+          "place_description": "Населённый пункт в историческом районе Ninh Hòa. Контрольная метка V4 находится у коридора QL1.",
+          "description_sources": [
+            {
+              "label": "Báo Khánh Hòa",
+              "url": "https://baokhanhhoa.vn/tra-cuu-nhanh/kh-cu/ninh-hoa/ninh-ich/202507/ninh-ich-97f49db/"
+            }
+          ],
+          "photo_gap": "Не удалось подтвердить открытое фото нужного поселения."
         },
         {
           "number": 9,
@@ -569,8 +748,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 11.359597006657676
+          "photo": "ninh-hoa",
+          "distance_from_previous": 11.359597006657676,
+          "place_description": "Городской район, известный местными блюдами из маринованной свинины nem Ninh Hòa.",
+          "description_sources": [
+            {
+              "label": "Туристический портал Нячанга",
+              "url": "https://nhatrang-travel.com/en/introduce/history-culture/ninh-hoa-fermented-pork-roll.html"
+            }
+          ]
         },
         {
           "number": 10,
@@ -589,8 +775,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 26.355877883785382
+          "photo": "van-gia",
+          "distance_from_previous": 26.355877883785382,
+          "place_description": "Прибрежный населённый пункт района Vạn Ninh, у бухты Vân Phong.",
+          "description_sources": [
+            {
+              "label": "Администрация Vân Phong",
+              "url": "https://vanphong.khanhhoa.gov.vn/quy-hoach-phan-khu/khu-%C4%91%C3%B4-th%E1%BB%8B-v%E1%BA%A1n-gi%C3%A3-v%C3%A0-v%C3%B9ng-ph%E1%BB%A5-c%E1%BA%ADn"
+            }
+          ]
         },
         {
           "number": 11,
@@ -610,7 +803,15 @@
           "note": "Мотоциклам нельзя в тоннель Cổ Mã; использовать только открытую старую дорогу.",
           "warning": true,
           "photo": null,
-          "distance_from_previous": 19.684652709754328
+          "distance_from_previous": 19.684652709754328,
+          "place_description": "Район старого перевала Cổ Mã. Новый тоннель относится к проекту Đèo Cả–Cổ Mã; исходная точка V4 обозначает именно старый перевал, не тоннель.",
+          "description_sources": [
+            {
+              "label": "HHV — проект тоннелей Cổ Mã и Đèo Cả",
+              "url": "https://hhv.com.vn/xay-dung-ham-deo-ca-ham-co-ma-va-duong-dan/"
+            }
+          ],
+          "photo_gap": "Не удалось отличить старый перевал от тоннеля и соседнего Đèo Cả."
         },
         {
           "number": 12,
@@ -629,8 +830,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 1.4263106253461642
+          "photo": "dai-lanh",
+          "distance_from_previous": 1.4263106253461642,
+          "place_description": "Прибрежная местность на QL1A, известная песчаным пляжем между горными склонами.",
+          "description_sources": [
+            {
+              "label": "Национальное управление туризма",
+              "url": "https://vietnamtourism.vn/index.php/tourism/items/939"
+            }
+          ]
         },
         {
           "number": 13,
@@ -650,7 +858,14 @@
           "note": "Тоннель Đèo Cả исключить: старый перевал при открытом проезде.",
           "warning": true,
           "photo": "deo-ca",
-          "distance_from_previous": 6.59867970620302
+          "distance_from_previous": 6.59867970620302,
+          "place_description": "Перевал на историческом коридоре QL1A. Современный тоннель и старая дорога — разные варианты; проезд требует отдельной проверки.",
+          "description_sources": [
+            {
+              "label": "HHV — проект тоннелей Cổ Mã и Đèo Cả",
+              "url": "https://hhv.com.vn/xay-dung-ham-deo-ca-ham-co-ma-va-duong-dan/"
+            }
+          ]
         },
         {
           "number": 14,
@@ -669,8 +884,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 1.6477815082432623
+          "photo": "vung-ro",
+          "distance_from_previous": 1.6477815082432623,
+          "place_description": "Защищённая горами бухта, используемая рыбаками и судами как естественное укрытие.",
+          "description_sources": [
+            {
+              "label": "National Defence Journal — Vũng Rô",
+              "url": "https://tapchiqptd.vn/en/research-and-discussion/natural-conditions-and-potentials-of-vung-ro-bay/19816.html"
+            }
+          ]
         },
         {
           "number": 15,
@@ -689,8 +911,19 @@
           "gpx_ru": "Метка района; оставить скутер на разрешённом общественном подъезде и идти пешком, не ехать к маяку.",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 4.938982698921258
+          "photo": "mui-dien",
+          "distance_from_previous": 4.938982698921258,
+          "place_description": "Скалистый мыс, также известный как Mũi Đại Lãnh; над морем находится маяк.",
+          "description_sources": [
+            {
+              "label": "Vietnam Tourism Information",
+              "url": "https://www.vietnamtourism.org.vn/attractions/nature-adventure/beaches-and-islands/mui-dien-dien-cape-where-the-sunrise-is-firstly-seen.html"
+            },
+            {
+              "label": "VNCT — мыс Mũi Điện и пляж Bãi Môn",
+              "url": "https://vnct.org/en/destinations/cape-mui-dien/"
+            }
+          ]
         },
         {
           "number": 16,
@@ -710,7 +943,14 @@
           "note": "",
           "warning": false,
           "photo": "tuy-hoa",
-          "distance_from_previous": 26.3161813411646
+          "distance_from_previous": 26.3161813411646,
+          "place_description": "Прибрежный город у реки Đà Rằng, которая протекает через город к морю.",
+          "description_sources": [
+            {
+              "label": "Портал Vietnam.vn — река Đà Rằng",
+              "url": "https://www.vietnam.vn/en/song-da-rang-dong-song-lau-say-huyen-thoai-cua-phu-yen"
+            }
+          ]
         }
       ],
       "pois": [
@@ -732,7 +972,14 @@
           "anchor": 12,
           "distance_to_anchor": 0.0,
           "distance_from_previous_poi": null,
-          "photo": "dai-lanh"
+          "photo": "dai-lanh",
+          "place_description": "Песчаный пляж у горных склонов на побережье Vạn Ninh; не путать с одноимённым мысом.",
+          "description_sources": [
+            {
+              "label": "Национальное управление туризма",
+              "url": "https://vietnamtourism.vn/index.php/tourism/items/939"
+            }
+          ]
         },
         {
           "name": "Vũng Rô — бухта",
@@ -752,7 +999,14 @@
           "anchor": 14,
           "distance_to_anchor": 0.0,
           "distance_from_previous_poi": 7.803376842311667,
-          "photo": "vung-ro"
+          "photo": "vung-ro",
+          "place_description": "Бухта с защищённой акваторией и рыболовством.",
+          "description_sources": [
+            {
+              "label": "National Defence Journal — Vũng Rô",
+              "url": "https://tapchiqptd.vn/en/research-and-discussion/natural-conditions-and-potentials-of-vung-ro-bay/19816.html"
+            }
+          ]
         },
         {
           "name": "Bãi Môn — пляж",
@@ -776,7 +1030,14 @@
           "anchor": 15,
           "distance_to_anchor": 0.04103631694488171,
           "distance_from_previous_poi": 4.978600826994745,
-          "photo": "bai-mon"
+          "photo": "bai-mon",
+          "place_description": "Небольшой пляж у подножия мыса Mũi Điện; отдельная от маяка достопримечательность.",
+          "description_sources": [
+            {
+              "label": "VNCT — мыс Mũi Điện и пляж Bãi Môn",
+              "url": "https://vnct.org/en/destinations/cape-mui-dien/"
+            }
+          ]
         },
         {
           "name": "Mũi Điện — мыс и маяк",
@@ -800,7 +1061,18 @@
           "anchor": 15,
           "distance_to_anchor": 0.0,
           "distance_from_previous_poi": 0.04103631694488171,
-          "photo": "mui-dien"
+          "photo": "mui-dien",
+          "place_description": "Мыс с историческим маяком и видом на открытое море.",
+          "description_sources": [
+            {
+              "label": "Vietnam Tourism Information",
+              "url": "https://www.vietnamtourism.org.vn/attractions/nature-adventure/beaches-and-islands/mui-dien-dien-cape-where-the-sunrise-is-firstly-seen.html"
+            },
+            {
+              "label": "VNCT — мыс Mũi Điện и пляж Bãi Môn",
+              "url": "https://vnct.org/en/destinations/cape-mui-dien/"
+            }
+          ]
         }
       ],
       "color": "#c45d42",
@@ -850,8 +1122,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": null
+          "photo": "tuy-hoa",
+          "distance_from_previous": null,
+          "place_description": "Начало прибрежного дня в городе у устья Đà Rằng.",
+          "description_sources": [
+            {
+              "label": "Портал Vietnam.vn — река Đà Rằng",
+              "url": "https://www.vietnam.vn/en/song-da-rang-dong-song-lau-say-huyen-thoai-cua-phu-yen"
+            }
+          ]
         },
         {
           "number": 2,
@@ -870,8 +1149,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 20.673557987318055
+          "photo": "o-loan",
+          "distance_from_previous": 20.673557987318055,
+          "place_description": "Лагуна в историческом районе Tuy An, известная моллюсками и другими морепродуктами.",
+          "description_sources": [
+            {
+              "label": "VietnamNet — лагуна Ô Loan",
+              "url": "https://vietnamnet.vn/en/lagoon-known-for-seafood-E50657.html"
+            }
+          ]
         },
         {
           "number": 3,
@@ -890,8 +1176,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 8.586146079832657
+          "photo": "ganh-da-dia",
+          "distance_from_previous": 8.586146079832657,
+          "place_description": "Геологический памятник: при остывании лавы образовались характерные многоугольные базальтовые колонны.",
+          "description_sources": [
+            {
+              "label": "Исследование геологического наследия",
+              "url": "https://ihsjournal.vn/dlnv/en/article/view/551"
+            }
+          ]
         },
         {
           "number": 4,
@@ -910,8 +1203,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 13.07780535399034
+          "photo": "song-cau",
+          "distance_from_previous": 13.07780535399034,
+          "place_description": "Прибрежный район, тесно связанный с бухтой Xuân Đài и местным рыболовством.",
+          "description_sources": [
+            {
+              "label": "Báo Phú Yên — бухта Xuân Đài",
+              "url": "https://en.phuyen.baodaklak.vn/4/62251/xuan-dai-bay---heavenly-scenery/"
+            }
+          ]
         },
         {
           "number": 5,
@@ -931,7 +1231,15 @@
           "note": "Проверить QL1D. Не ехать через тоннель Cù Mông.",
           "warning": false,
           "photo": null,
-          "distance_from_previous": 13.524739293715003
+          "distance_from_previous": 13.524739293715003,
+          "place_description": "Прибрежная местность полуострова Xuân Hải между морем и лагуной Cù Mông; через неё проходит QL1D.",
+          "description_sources": [
+            {
+              "label": "План предупреждения бедствий Xuân Hải",
+              "url": "https://chinhsach.dmptc.gov.vn/Uploads/Thu%20vien%20tai%20lieu/ke%20hoach%20pctt/Mau%20KH%20PCTT%20Xuan%20Hai%20Tx%20Song%20Cau%20Phu%20Yen.pdf#page=35"
+            }
+          ],
+          "photo_gap": "Нет надёжно определённого открытого снимка именно этого участка Xuân Hải."
         },
         {
           "number": 6,
@@ -951,7 +1259,15 @@
           "note": "",
           "warning": false,
           "photo": null,
-          "distance_from_previous": 9.82052551200625
+          "distance_from_previous": 9.82052551200625,
+          "place_description": "В исходном KML эта координата относится к мосту на QL1D, а не к одноимённому пляжу или гостинице.",
+          "description_sources": [
+            {
+              "label": "Исходный KML V4 (точка моста)",
+              "url": "data/original/Vietnam_MyMaps_All.kml"
+            }
+          ],
+          "photo_gap": "Метка относится к мосту; фото одноимённых пляжей не использовано."
         },
         {
           "number": 7,
@@ -971,7 +1287,15 @@
           "note": "",
           "warning": false,
           "photo": null,
-          "distance_from_previous": 3.2796792151571736
+          "distance_from_previous": 3.2796792151571736,
+          "place_description": "Рыбацкая деревня и пляж южнее Куинёна; не путать с Bãi Xép около Туихоа.",
+          "description_sources": [
+            {
+              "label": "Lonely Planet — Куинён и Bãi Xép",
+              "url": "https://www.lonelyplanet.com/articles/guide-to-quy-nhon-vietnam"
+            }
+          ],
+          "photo_gap": "Не найден снимок именно деревни Bãi Xép у Куинёна с проверенной открытой лицензией."
         },
         {
           "number": 8,
@@ -990,8 +1314,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 10.908868009263195
+          "photo": "quy-nhon",
+          "distance_from_previous": 10.908868009263195,
+          "place_description": "Прибрежный город с длинным городским пляжем и набережной, подходящий для обеденной остановки.",
+          "description_sources": [
+            {
+              "label": "Lonely Planet — Куинён",
+              "url": "https://www.lonelyplanet.com/articles/guide-to-quy-nhon-vietnam"
+            }
+          ]
         },
         {
           "number": 9,
@@ -1011,7 +1342,15 @@
           "note": "На DT639 у Cát Tiến сообщалось о камнепадах и оползневом риске.",
           "warning": false,
           "photo": null,
-          "distance_from_previous": 18.665141619853223
+          "distance_from_previous": 18.665141619853223,
+          "place_description": "Прибрежная местность к северу от Куинёна, в направлении Đề Gi, в историческом районе Phù Cát.",
+          "description_sources": [
+            {
+              "label": "Báo Giao thông — прибрежный коридор",
+              "url": "https://baogiaothong.mediacdn.vn/603483875699699712/2023/10/3/so-79-1696300940662101915239.pdf#page=6"
+            }
+          ],
+          "photo_gap": "Найденные изображения относятся преимущественно к памятникам/другим местам; не подтверждены подходящие права или местность."
         },
         {
           "number": 10,
@@ -1031,7 +1370,15 @@
           "note": "Дорожные работы у Đề Gi; при непроезде использовать обычную QL1. Не заезжать на причал.",
           "warning": true,
           "photo": null,
-          "distance_from_previous": 19.71272498664328
+          "distance_from_previous": 19.71272498664328,
+          "place_description": "Место, где одноимённая лагуна встречается с морем; в районе действуют рыбацкие промыслы.",
+          "description_sources": [
+            {
+              "label": "Báo Gia Lai — побережье и лагуна Đề Gi",
+              "url": "https://baogialai.com.vn/bai-bien-de-gi-post413957.html"
+            }
+          ],
+          "photo_gap": "Есть фото в прессе, но нет подтверждения открытой лицензии на фото гавани."
         },
         {
           "number": 11,
@@ -1050,8 +1397,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 39.69662753005416
+          "photo": "bong-son",
+          "distance_from_previous": 39.69662753005416,
+          "place_description": "Населённый пункт на реке Lại Giang в историческом районе Hoài Nhơn. Финиш третьего дня.",
+          "description_sources": [
+            {
+              "label": "Администрация Bồng Sơn — план 2024",
+              "url": "https://bongson-hoainhon.binhdinh.gov.vn/upload/102552/20241106/QD_PHE_DUYET_PA__PCTT_NAM_2024-BONG_SON_ef4bc.pdf#page=2"
+            }
+          ]
         }
       ],
       "pois": [
@@ -1077,7 +1431,14 @@
           "anchor": 2,
           "distance_to_anchor": 4.267225360932595,
           "distance_from_previous_poi": null,
-          "photo": "o-loan"
+          "photo": "o-loan",
+          "place_description": "Прибрежная лагуна, известная местными моллюсками и морепродуктами.",
+          "description_sources": [
+            {
+              "label": "VietnamNet — лагуна Ô Loan",
+              "url": "https://vietnamnet.vn/en/lagoon-known-for-seafood-E50657.html"
+            }
+          ]
         },
         {
           "name": "Gành Đá Đĩa — базальтовые колонны",
@@ -1101,7 +1462,14 @@
           "anchor": 3,
           "distance_to_anchor": 0.3227505614369931,
           "distance_from_previous_poi": 10.562255470258057,
-          "photo": "ganh-da-dia"
+          "photo": "ganh-da-dia",
+          "place_description": "Базальтовые колонны образованы вулканическими породами; их форма напоминает уложенные вместе многоугольные плиты.",
+          "description_sources": [
+            {
+              "label": "Исследование геологического наследия",
+              "url": "https://ihsjournal.vn/dlnv/en/article/view/551"
+            }
+          ]
         },
         {
           "name": "Bãi Xép — рыбацкая деревня",
@@ -1125,7 +1493,15 @@
           "anchor": 7,
           "distance_to_anchor": 0.0,
           "distance_from_previous_poi": 37.355497047331056,
-          "photo": null
+          "photo": null,
+          "place_description": "Рыбацкое поселение у пляжа южнее Куинёна, в районе Gành Ráng.",
+          "description_sources": [
+            {
+              "label": "Lonely Planet — Куинён и Bãi Xép",
+              "url": "https://www.lonelyplanet.com/articles/guide-to-quy-nhon-vietnam"
+            }
+          ],
+          "photo_gap": "Не найден снимок именно деревни Bãi Xép у Куинёна с проверенной открытой лицензией."
         },
         {
           "name": "Куинён — остановка на обед",
@@ -1145,7 +1521,14 @@
           "anchor": 8,
           "distance_to_anchor": 0.0,
           "distance_from_previous_poi": 10.908868009263195,
-          "photo": "quy-nhon"
+          "photo": "quy-nhon",
+          "place_description": "Городская набережная вдоль песчаного пляжа — вариант короткой прогулки.",
+          "description_sources": [
+            {
+              "label": "Lonely Planet — Куинён",
+              "url": "https://www.lonelyplanet.com/articles/guide-to-quy-nhon-vietnam"
+            }
+          ]
         },
         {
           "name": "Đề Gi — гавань",
@@ -1169,7 +1552,15 @@
           "anchor": 10,
           "distance_to_anchor": 0.0,
           "distance_from_previous_poi": 38.29056598333302,
-          "photo": null
+          "photo": null,
+          "place_description": "Гавань и прилегающая лагуна; здесь можно увидеть местные рыбацкие лодки.",
+          "description_sources": [
+            {
+              "label": "Báo Gia Lai — побережье и лагуна Đề Gi",
+              "url": "https://baogialai.com.vn/bai-bien-de-gi-post413957.html"
+            }
+          ],
+          "photo_gap": "Есть фото в прессе, но нет подтверждения открытой лицензии на фото гавани."
         }
       ],
       "color": "#40865c",
@@ -1215,8 +1606,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": null
+          "photo": "bong-son",
+          "distance_from_previous": null,
+          "place_description": "Начало заключительного дня в районе реки Lại Giang.",
+          "description_sources": [
+            {
+              "label": "Администрация Bồng Sơn — план 2024",
+              "url": "https://bongson-hoainhon.binhdinh.gov.vn/upload/102552/20241106/QD_PHE_DUYET_PA__PCTT_NAM_2024-BONG_SON_ef4bc.pdf#page=2"
+            }
+          ]
         },
         {
           "number": 2,
@@ -1236,7 +1634,14 @@
           "note": "",
           "warning": false,
           "photo": "sa-huynh",
-          "distance_from_previous": 27.46686970346459
+          "distance_from_previous": 27.46686970346459,
+          "place_description": "Прибрежный район с традицией добычи морской соли. Соляные поля выделены отдельно в KML.",
+          "description_sources": [
+            {
+              "label": "UNDP — традиционные соляные поля Sa Huỳnh",
+              "url": "https://www.undp.org/vietnam/publications/preservation-traditional-salt-field-associated-community-tourism-pho-thanh-ward-duc-pho-town-quang-ngai-province"
+            }
+          ]
         },
         {
           "number": 3,
@@ -1255,8 +1660,15 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 56.85076187675852
+          "photo": "quang-ngai",
+          "distance_from_previous": 56.85076187675852,
+          "place_description": "Городской центр Quảng Ngãi на реке Trà Khúc, на северном направлении вдоль побережья.",
+          "description_sources": [
+            {
+              "label": "Национальный цифровой архив культурного наследия — мост Trà Khúc",
+              "url": "https://cdt.gov.vn/data/cau-tra-khuc-1"
+            }
+          ]
         },
         {
           "number": 4,
@@ -1275,8 +1687,15 @@
           "gpx_ru": "Ориентировочная метка центра населённого пункта; обычная QL1A.",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 20.80169840714433
+          "photo": "chau-o",
+          "distance_from_previous": 20.80169840714433,
+          "place_description": "Поселение у реки Trà Bồng, исторический торговый и административный центр Bình Sơn на QL1A.",
+          "description_sources": [
+            {
+              "label": "Администрация Bình Sơn — описание Châu Ổ",
+              "url": "https://binhson.quangngai.gov.vn/upload/2006783/20250520/De_an_BS_743f4.pdf#page=4"
+            }
+          ]
         },
         {
           "number": 5,
@@ -1295,8 +1714,15 @@
           "gpx_ru": "Ориентировочная метка центра населённого пункта; обычная QL1A.",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 18.497281587121588
+          "photo": "nui-thanh",
+          "distance_from_previous": 18.497281587121588,
+          "place_description": "Населённый пункт на прибрежном транспортном коридоре, с железнодорожной станцией Núi Thành.",
+          "description_sources": [
+            {
+              "label": "Mapcarta — станция Núi Thành",
+              "url": "https://mapcarta.com/N7153496935"
+            }
+          ]
         },
         {
           "number": 6,
@@ -1315,8 +1741,19 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 21.907477285584175
+          "photo": "tam-thanh",
+          "distance_from_previous": 21.907477285584175,
+          "place_description": "Рыбацкая деревня у Тамки, известная проектом росписи домов, созданным в 2016 году при сотрудничестве Вьетнама и Республики Корея.",
+          "description_sources": [
+            {
+              "label": "Национальное управление туризма — проект росписей",
+              "url": "https://vietnamtourism.gov.vn/en/post/10626"
+            },
+            {
+              "label": "Администрация Quảng Phú — Tam Thanh",
+              "url": "https://quangphu.danang.gov.vn/gioi-thieu-chung/gioi-thieu-chung-311911"
+            }
+          ]
         },
         {
           "number": 7,
@@ -1335,8 +1772,19 @@
           "gpx_ru": "",
           "note": "",
           "warning": false,
-          "photo": null,
-          "distance_from_previous": 37.75191247026551
+          "photo": "cua-dai",
+          "distance_from_previous": 37.75191247026551,
+          "place_description": "Прибрежная часть района Хойана, известная пляжем Cửa Đại; старый город находится отдельно от данной метки.",
+          "description_sources": [
+            {
+              "label": "Hoi An World Heritage — достопримечательности",
+              "url": "https://hoianworldheritage.org.vn/en/news/Sightseeing.hwh"
+            },
+            {
+              "label": "UNESCO — старый город Хойан",
+              "url": "https://whc.unesco.org/en/list/948/"
+            }
+          ]
         },
         {
           "number": 8,
@@ -1356,7 +1804,14 @@
           "note": "",
           "warning": false,
           "photo": "da-nang",
-          "distance_from_previous": 24.87763204891594
+          "distance_from_previous": 24.87763204891594,
+          "place_description": "Крупный приморский город на реке Hàn, известный мостом Дракона и городскими пляжами. Финиш V4.",
+          "description_sources": [
+            {
+              "label": "Vietnam Tourism — Дананг",
+              "url": "https://vietnam.travel/things-to-do/must-visit-places-in-da-nang/"
+            }
+          ]
         }
       ],
       "pois": [
@@ -1382,7 +1837,14 @@
           "anchor": 2,
           "distance_to_anchor": 1.3051381151715211,
           "distance_from_previous_poi": null,
-          "photo": null
+          "photo": "sa-huynh-salt",
+          "place_description": "Традиционное солеварение Sa Huỳnh основано на испарении морской воды на открытых полях.",
+          "description_sources": [
+            {
+              "label": "UNDP — традиционные соляные поля Sa Huỳnh",
+              "url": "https://www.undp.org/vietnam/publications/preservation-traditional-salt-field-associated-community-tourism-pho-thanh-ward-duc-pho-town-quang-ngai-province"
+            }
+          ]
         },
         {
           "name": "Tam Thanh — расписная деревня",
@@ -1406,7 +1868,19 @@
           "anchor": 6,
           "distance_to_anchor": 0.0,
           "distance_from_previous_poi": 115.37190425689057,
-          "photo": null
+          "photo": null,
+          "place_description": "В 2016 году в рыбацком поселении в рамках вьетнамско-корейского проекта расписали стены жилых домов.",
+          "description_sources": [
+            {
+              "label": "Национальное управление туризма — проект росписей",
+              "url": "https://vietnamtourism.gov.vn/en/post/10626"
+            },
+            {
+              "label": "Администрация Quảng Phú — Tam Thanh",
+              "url": "https://quangphu.danang.gov.vn/gioi-thieu-chung/gioi-thieu-chung-311911"
+            }
+          ],
+          "photo_gap": "Фото самой расписной деревни не добавлено: нет снимка с подтверждённой лицензией фотографа и правами на изображённые муралы. Фото местного пляжа находится у контрольной точки."
         },
         {
           "name": "Cửa Đại — пляж",
@@ -1430,7 +1904,14 @@
           "anchor": 7,
           "distance_to_anchor": 2.2125280713988404,
           "distance_from_previous_poi": 39.653841648729,
-          "photo": "cua-dai"
+          "photo": "cua-dai",
+          "place_description": "Морской пляж в окрестностях Хойана; посещение отдельно от исторического центра.",
+          "description_sources": [
+            {
+              "label": "Hoi An World Heritage — достопримечательности",
+              "url": "https://hoianworldheritage.org.vn/en/news/Sightseeing.hwh"
+            }
+          ]
         },
         {
           "name": "Хойан — старый город (опционально)",
@@ -1454,7 +1935,14 @@
           "anchor": 7,
           "distance_to_anchor": 5.309837781607188,
           "distance_from_previous_poi": 4.211021213502813,
-          "photo": "hoi-an"
+          "photo": "hoi-an",
+          "place_description": "Исторический торговый порт, сохранивший архитектуру периода международной торговли XV–XIX веков; объект Всемирного наследия UNESCO.",
+          "description_sources": [
+            {
+              "label": "UNESCO — старый город Хойан",
+              "url": "https://whc.unesco.org/en/list/948/"
+            }
+          ]
         }
       ],
       "color": "#3c79a4",
