@@ -25,6 +25,32 @@
     area.style.cssText='width:100%;min-height:100px;font:inherit;resize:vertical;';
     btn.after(area);area.focus();area.select();say('Выделена ссылка для ручного копирования');
   }));
+  const viewer = document.getElementById('viewer');
+  if (viewer.showModal) {
+    const image = viewer.querySelector('img');
+    const zoom = viewer.querySelector('.zoom');
+    zoom.addEventListener('click', () => {
+      const enlarged = image.classList.toggle('zoomed');
+      zoom.setAttribute('aria-pressed', String(enlarged));
+    });
+    viewer.addEventListener('close', () => {
+      image.classList.remove('zoomed');
+      zoom.setAttribute('aria-pressed', 'false');
+    });
+    document.querySelectorAll('.map-preview').forEach(link => {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        image.src = link.href;
+        image.alt = link.querySelector('img').alt;
+        viewer.showModal();
+        viewer.scrollTo(0, 0);
+      });
+    });
+    viewer.addEventListener('click', event => {
+      if (event.target === viewer) viewer.close();
+    });
+  }
   const links=[...document.querySelectorAll('.topbar nav a')];
   const sections=links.map(a=>document.querySelector(a.getAttribute('href')));
   let pending=false;
@@ -33,5 +59,6 @@
     sections.forEach((s,i)=>{if(s && s.getBoundingClientRect().top<=140)idx=i;});
     links.forEach((a,i)=>i===idx?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
   }
+  window.addEventListener('resize', update);
   window.addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(update);}},{passive:true});update();
 })();
