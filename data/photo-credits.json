@@ -549,5 +549,84 @@
       "primary": true,
       "globe": "earth"
     }
+  },
+  "pongour": {
+    "name": "Водопад Pongour, Lâm Đồng",
+    "title": "VN Pongour tango7174.jpg",
+    "author": "Tango7174",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VN_Pongour_tango7174.jpg",
+    "description": "Pongour Falls, Lam Dong Province, Vietnam.",
+    "file": "assets/photos/pongour.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 202438,
+    "change": "Оригинал Wikimedia, без редактирования"
+  },
+  "thap-nhan": {
+    "name": "Чамская башня Tháp Nhạn в Туйхоа",
+    "title": "Tháp Nhạn, Tuy Hòa, Phú Yên.JPG",
+    "author": "Dongson*vmvn at vi.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A1p_Nh%E1%BA%A1n,_Tuy_H%C3%B2a,_Ph%C3%BA_Y%C3%AAn.JPG",
+    "description": "The Cham tower Nhan in Tuy Hoa, Phu Yen, Vietnam",
+    "file": "assets/photos/thap-nhan.jpg",
+    "width": 960,
+    "height": 1280,
+    "bytes": 365860,
+    "change": "Миниатюра Wikimedia, без редактирования"
+  },
+  "banh-it": {
+    "name": "Чамские башни Bánh Ít, Bình Định",
+    "title": "Banh It.jpg",
+    "author": "BertholdD",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Banh_It.jpg",
+    "description": "Banh It Cham towers in Binh Dinh Province, Vietnam",
+    "file": "assets/photos/banh-it.jpg",
+    "width": 960,
+    "height": 641,
+    "bytes": 141805,
+    "change": "Миниатюра Wikimedia, без редактирования"
+  },
+  "marble": {
+    "name": "Пещера Huyền Không, Мраморные горы Дананга",
+    "title": "Huyen Khong Cave 1.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Huyen_Khong_Cave_1.jpg",
+    "description": "The Huyen Khong Cave on Thuy Son in the Marble Mountains.",
+    "file": "assets/photos/marble.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 152414,
+    "change": "Миниатюра Wikimedia, без редактирования",
+    "source_coordinates": {
+      "lat": 16.004357,
+      "lon": 108.262279,
+      "primary": true,
+      "globe": "earth"
+    }
+  },
+  "son-my": {
+    "name": "Sơn Mỹ — мемориальный монумент (07.10.2019)",
+    "title": "My Lai Memorial, Vietnam (48865199658).jpg",
+    "author": "Nick",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:My_Lai_Memorial,_Vietnam_(48865199658).jpg",
+    "description": "My Lai Memorial, Vietnam",
+    "file": "assets/photos/son-my.jpg",
+    "width": 960,
+    "height": 603,
+    "bytes": 256674,
+    "change": "Миниатюра Wikimedia, без редактирования",
+    "flickr_source": "https://www.flickr.com/photos/34517490@N00/48865199658/",
+    "author_url": "https://www.flickr.com/people/34517490@N00",
+    "license_review": "FlickreviewR 2 · 11.12.2021 · CC BY 2.0"
   }
 }
