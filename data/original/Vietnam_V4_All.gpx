@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="ChatGPT">
+  <rte>
+    <name>V4 01 Scooter - HCMC to Da Lat</name>
+    <desc>Ordinary QL1 / QL20 / QL27 / DT725. Avoid CT01 and Lien Khuong-Prenn. Approximate locality/POI coordinates, route points only; verify scooter routing and snap to legal paved public roads.</desc>
+    <rtept lat="10.7769" lon="106.7009">
+      <name>Ho Chi Minh</name>
+    </rtept>
+    <rtept lat="10.957" lon="106.842">
+      <name>Bien Hoa</name>
+    </rtept>
+    <rtept lat="10.948" lon="107.137">
+      <name>Dau Giay</name>
+    </rtept>
+    <rtept lat="11.188" lon="107.345">
+      <name>Dinh Quan</name>
+    </rtept>
+    <rtept lat="11.383" lon="107.526">
+      <name>Madagui</name>
+    </rtept>
+    <rtept lat="11.5258" lon="107.7698">
+      <name>Bao Loc</name>
+    </rtept>
+    <rtept lat="11.583" lon="108.073">
+      <name>Di Linh</name>
+    </rtept>
+    <rtept lat="11.746" lon="108.369">
+      <name>Lien Nghia</name>
+    </rtept>
+    <rtept lat="11.82467" lon="108.33727">
+      <name>Nam Ban - DT725</name>
+      <desc>Via QL27 and Cua Rung junction; no Lien Khuong expressway. Town checkpoint.</desc>
+    </rtept>
+    <rtept lat="11.9156" lon="108.3587">
+      <name>Ta Nung - DT725</name>
+      <desc>Locality checkpoint; use paved DT725.</desc>
+    </rtept>
+    <rtept lat="11.9402" lon="108.4376">
+      <name>Da Lat</name>
+    </rtept>
+  </rte>
+  <rte>
+    <name>V4 02 Scooter - Da Lat to Tuy Hoa</name>
+    <desc>QL27C only if open and safe; QL1 via Dien Khanh, Luong Son, Ninh Ich; old Co Ma and Deo Ca passes; no tunnels. Approximate locality/POI coordinates, route points only; verify scooter routing and snap to legal paved public roads.</desc>
+    <rtept lat="11.9402" lon="108.4376">
+      <name>Da Lat</name>
+    </rtept>
+    <rtept lat="12.007" lon="108.449">
+      <name>Lac Duong</name>
+    </rtept>
+    <rtept lat="12.2034" lon="108.7351">
+      <name>Khanh Le pass - check daytime opening</name>
+    </rtept>
+    <rtept lat="12.276" lon="108.902">
+      <name>Khanh Vinh</name>
+    </rtept>
+    <rtept lat="12.268603" lon="108.983431">
+      <name>Dien Tho - QL27C</name>
+      <desc>Approximate QL27C corridor; then ordinary QL1A north.</desc>
+    </rtept>
+    <rtept lat="12.2598" lon="109.1">
+      <name>Dien Khanh</name>
+    </rtept>
+    <rtept lat="12.33652" lon="109.1996">
+      <name>Luong Son</name>
+    </rtept>
+    <rtept lat="12.3996" lon="109.17373">
+      <name>Ninh Ich - QL1 corridor</name>
+      <desc>Near QL1 school; snap to public road, not school grounds.</desc>
+    </rtept>
+    <rtept lat="12.49" lon="109.125">
+      <name>Ninh Hoa</name>
+    </rtept>
+    <rtept lat="12.706" lon="109.225">
+      <name>Van Gia</name>
+    </rtept>
+    <rtept lat="12.81667" lon="109.36667">
+      <name>Co Ma old pass</name>
+      <desc>Approximate pass location; do not enter tunnel.</desc>
+    </rtept>
+    <rtept lat="12.8268" lon="109.3586">
+      <name>Dai Lanh</name>
+    </rtept>
+    <rtept lat="12.8711" lon="109.3991">
+      <name>Deo Ca old pass</name>
+      <desc>Approximate pass location; do not enter tunnel.</desc>
+    </rtept>
+    <rtept lat="12.87125" lon="109.4143">
+      <name>Vung Ro</name>
+    </rtept>
+    <rtept lat="12.896667" lon="109.451667">
+      <name>Mui Dien lighthouse area</name>
+      <desc>Approximate attraction area; park on public access road and walk, do not ride to lighthouse.</desc>
+    </rtept>
+    <rtept lat="13.09691" lon="109.3222">
+      <name>Tuy Hoa</name>
+    </rtept>
+  </rte>
+  <rte>
+    <name>V4 03 Scooter - Tuy Hoa to Bong Son</name>
+    <desc>Use coastal QL1D via Xuan Hai and Bai Rang; avoid Cu Mong tunnel; DT639 where paved and open. Approximate locality/POI coordinates, route points only; verify scooter routing and snap to legal paved public roads.</desc>
+    <rtept lat="13.09691" lon="109.3222">
+      <name>Tuy Hoa</name>
+    </rtept>
+    <rtept lat="13.28" lon="109.289">
+      <name>O Loan lagoon</name>
+    </rtept>
+    <rtept lat="13.357058" lon="109.294089">
+      <name>Ganh Da Dia</name>
+    </rtept>
+    <rtept lat="13.45" lon="109.22">
+      <name>Song Cau</name>
+    </rtept>
+    <rtept lat="13.569444444444445" lon="109.24361111111111">
+      <name>QL1D - Xuan Hai south</name>
+      <desc>Road endpoint from official geographic gazetteer; coastal route, not Cu Mong tunnel.</desc>
+    </rtept>
+    <rtept lat="13.655833333333334" lon="109.22472222222223">
+      <name>QL1D - Bai Rang bridge</name>
+      <desc>Bridge checkpoint from official geographic gazetteer.</desc>
+    </rtept>
+    <rtept lat="13.6846256" lon="109.231308">
+      <name>Bai Xep coastal access QL1D</name>
+      <desc>Beach locality; stay on paved QL1D or use signed access only.</desc>
+    </rtept>
+    <rtept lat="13.782" lon="109.219">
+      <name>Quy Nhon</name>
+    </rtept>
+    <rtept lat="13.9498" lon="109.2236">
+      <name>Cat Tien - coastal corridor</name>
+    </rtept>
+    <rtept lat="14.12604" lon="109.20383">
+      <name>De Gi harbour area</name>
+      <desc>Pier is a POI; use public approach road only; do not ride onto pier.</desc>
+    </rtept>
+    <rtept lat="14.43413" lon="109.01772">
+      <name>Bong Son</name>
+    </rtept>
+  </rte>
+  <rte>
+    <name>V4 04 Scooter - Bong Son to Da Nang</name>
+    <desc>Ordinary QL1 via Sa Huynh and Quang Ngai, then Tam Thanh and Vo Chi Cong coastal corridor. Avoid CT01. Approximate locality/POI coordinates, route points only; verify scooter routing and snap to legal paved public roads.</desc>
+    <rtept lat="14.43413" lon="109.01772">
+      <name>Bong Son</name>
+    </rtept>
+    <rtept lat="14.67672" lon="109.06581">
+      <name>Sa Huynh</name>
+    </rtept>
+    <rtept lat="15.121" lon="108.804">
+      <name>Quang Ngai</name>
+    </rtept>
+    <rtept lat="15.305" lon="108.769">
+      <name>Chau O - Binh Son QL1A</name>
+      <desc>Approximate town centre; use ordinary QL1A.</desc>
+    </rtept>
+    <rtept lat="15.429" lon="108.654">
+      <name>Nui Thanh - QL1A</name>
+      <desc>Approximate town centre; use ordinary QL1A.</desc>
+    </rtept>
+    <rtept lat="15.5973" lon="108.5477">
+      <name>Tam Thanh mural village</name>
+    </rtept>
+    <rtept lat="15.8935" lon="108.3753">
+      <name>Cua Dai - Hoi An</name>
+    </rtept>
+    <rtept lat="16.047" lon="108.206">
+      <name>Da Nang</name>
+    </rtept>
+  </rte>
+</gpx>

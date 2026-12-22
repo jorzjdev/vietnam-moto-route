@@ -1,0 +1,1465 @@
+{
+  "source_note": "GPX V4 and KML created 21.12.2026. Coordinates approximate. Direct distances Haversine, radius 6371.0088 km; not road routing.",
+  "days": [
+    {
+      "number": 1,
+      "title": "Хошимин → Далат",
+      "source_title": "01 — Хошимин – Далат",
+      "source_file": "01_Day_1.kml",
+      "route_name": "V4 01 Scooter - HCMC to Da Lat",
+      "gpx_description": "Ordinary QL1 / QL20 / QL27 / DT725. Avoid CT01 and Lien Khuong-Prenn. Approximate locality/POI coordinates, route points only; verify scooter routing and snap to legal paved public roads.",
+      "historical_km": 342,
+      "historical_time": "10–11 ч",
+      "roads": "QL1 / QL20 / QL27 / DT725",
+      "summary": "06:00. Через Bảo Lộc, Di Linh, Nam Ban и Tà Nung. Не CT01 и не Liên Khương–Prenn.",
+      "maps": [
+        {
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Ho+Chi+Minh+City%2C+Vietnam&destination=Bao+Loc%2C+Vietnam&waypoints=Bien+Hoa%2C+Vietnam%7CDau+Giay%2C+Vietnam%7CMadagui%2C+Vietnam&travelmode=driving&avoid=highways%2Cferries",
+          "label": "1. Ho Chi Minh City → Bao Loc"
+        },
+        {
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Bao+Loc%2C+Vietnam&destination=Da+Lat%2C+Vietnam&waypoints=Di+Linh%2C+Vietnam%7CNam+Ban%2C+Vietnam%7CTa+Nung%2C+Vietnam&travelmode=driving&avoid=highways%2Cferries",
+          "label": "2. Bao Loc → Da Lat"
+        }
+      ],
+      "points": [
+        {
+          "number": 1,
+          "name": "Хошимин",
+          "gpx_name": "Ho Chi Minh",
+          "coordinate": [
+            10.7769,
+            106.7009
+          ],
+          "gpx_coord_strings": [
+            "10.7769",
+            "106.7009"
+          ],
+          "source_description": "День 1. Контрольная точка 1/11. Старт. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": "hcmc",
+          "distance_from_previous": null
+        },
+        {
+          "number": 2,
+          "name": "Biên Hòa",
+          "gpx_name": "Bien Hoa",
+          "coordinate": [
+            10.957,
+            106.842
+          ],
+          "gpx_coord_strings": [
+            "10.957",
+            "106.842"
+          ],
+          "source_description": "День 1. Контрольная точка 2/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 25.267859415123894
+        },
+        {
+          "number": 3,
+          "name": "Dầu Giây",
+          "gpx_name": "Dau Giay",
+          "coordinate": [
+            10.948,
+            107.137
+          ],
+          "gpx_coord_strings": [
+            "10.948",
+            "107.137"
+          ],
+          "source_description": "День 1. Контрольная точка 3/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 32.22059523647693
+        },
+        {
+          "number": 4,
+          "name": "Định Quán",
+          "gpx_name": "Dinh Quan",
+          "coordinate": [
+            11.188,
+            107.345
+          ],
+          "gpx_coord_strings": [
+            "11.188",
+            "107.345"
+          ],
+          "source_description": "День 1. Контрольная точка 4/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 35.03430015823202
+        },
+        {
+          "number": 5,
+          "name": "Madagui",
+          "gpx_name": "Madagui",
+          "coordinate": [
+            11.383,
+            107.526
+          ],
+          "gpx_coord_strings": [
+            "11.383",
+            "107.526"
+          ],
+          "source_description": "День 1. Контрольная точка 5/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 29.32079414609751
+        },
+        {
+          "number": 6,
+          "name": "Bảo Lộc",
+          "gpx_name": "Bao Loc",
+          "coordinate": [
+            11.5258,
+            107.7698
+          ],
+          "gpx_coord_strings": [
+            "11.5258",
+            "107.7698"
+          ],
+          "source_description": "День 1. Контрольная точка 6/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": "bao-loc",
+          "distance_from_previous": 30.95263583965344
+        },
+        {
+          "number": 7,
+          "name": "Di Linh",
+          "gpx_name": "Di Linh",
+          "coordinate": [
+            11.583,
+            108.073
+          ],
+          "gpx_coord_strings": [
+            "11.583",
+            "108.073"
+          ],
+          "source_description": "День 1. Контрольная точка 7/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 33.637913846778616
+        },
+        {
+          "number": 8,
+          "name": "Liên Nghĩa",
+          "gpx_name": "Lien Nghia",
+          "coordinate": [
+            11.746,
+            108.369
+          ],
+          "gpx_coord_strings": [
+            "11.746",
+            "108.369"
+          ],
+          "source_description": "День 1. Контрольная точка 8/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 36.98025598541173
+        },
+        {
+          "number": 9,
+          "name": "Nam Ban",
+          "gpx_name": "Nam Ban - DT725",
+          "coordinate": [
+            11.82467,
+            108.33727
+          ],
+          "gpx_coord_strings": [
+            "11.82467",
+            "108.33727"
+          ],
+          "source_description": "День 1. Контрольная точка 9/11. Обычная QL27/DT725. Не въезд на скоростную дорогу Liên Khương–Prenn.",
+          "gpx_description": "Via QL27 and Cua Rung junction; no Lien Khuong expressway. Town checkpoint.",
+          "gpx_ru": "Через QL27 и развязку Cửa Rừng; не использовать скоростную Liên Khương. Контрольная точка населённого пункта.",
+          "note": "Обычная QL27/DT725. Не въезд на скоростную дорогу Liên Khương–Prenn.",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 9.404870439266332
+        },
+        {
+          "number": 10,
+          "name": "Tà Nung",
+          "gpx_name": "Ta Nung - DT725",
+          "coordinate": [
+            11.9156,
+            108.3587
+          ],
+          "gpx_coord_strings": [
+            "11.9156",
+            "108.3587"
+          ],
+          "source_description": "День 1. Контрольная точка 10/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "Locality checkpoint; use paved DT725.",
+          "gpx_ru": "Контрольная точка района; использовать асфальтированную DT725.",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 10.37640114612623
+        },
+        {
+          "number": 11,
+          "name": "Далат",
+          "gpx_name": "Da Lat",
+          "coordinate": [
+            11.9402,
+            108.4376
+          ],
+          "gpx_coord_strings": [
+            "11.9402",
+            "108.4376"
+          ],
+          "source_description": "День 1. Контрольная точка 11/11. Финиш / ночёвка. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": "dalat",
+          "distance_from_previous": 9.009168034962125
+        }
+      ],
+      "pois": [
+        {
+          "name": "Парк Madagui",
+          "coordinate": [
+            11.42331,
+            107.57801
+          ],
+          "source_description": "День 1 · POI. Лесная природная зона; короткая остановка или прогулка. 15–30 мин.",
+          "description": "Лесная природная зона; короткая остановка или прогулка. 15–30 мин.",
+          "kind": "POI",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=%D0%9F%D0%B0%D1%80%D0%BA+Madagui%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://mapcarta.com/W407601487",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 5,
+          "distance_to_anchor": 7.226993073282216,
+          "distance_from_previous_poi": null,
+          "photo": null
+        },
+        {
+          "name": "Водопад Dambri (опционально)",
+          "coordinate": [
+            11.64197,
+            107.74292
+          ],
+          "source_description": "День 1 · POI. Отдельный заезд около Bảo Lộc; не планировать в длинный перегон при задержке. 60–90 мин.",
+          "description": "Отдельный заезд около Bảo Lộc; не планировать в длинный перегон при задержке. 60–90 мин.",
+          "kind": "POI",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4+Dambri%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://mapcarta.com/N3093994368",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 6,
+          "distance_to_anchor": 13.245228851889761,
+          "distance_from_previous_poi": 30.232070938807393,
+          "photo": "dambri"
+        },
+        {
+          "name": "Bảo Lộc — чайный и кофейный регион",
+          "coordinate": [
+            11.5258,
+            107.7698
+          ],
+          "source_description": "День 1 · район. Обед/топливо, чайные плантации в окрестностях. Метка центра города, не конкретной плантации. 35–50 мин.",
+          "description": "Обед/топливо, чайные плантации в окрестностях. Метка центра города, не конкретной плантации. 35–50 мин.",
+          "kind": "район",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o+L%E1%BB%99c%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            }
+          ],
+          "anchor": 6,
+          "distance_to_anchor": 0.0,
+          "distance_from_previous_poi": 13.245228851889761,
+          "photo": null
+        },
+        {
+          "name": "Nam Ban — пагода Linh Ẩn / водопад Thác Voi",
+          "coordinate": [
+            11.82467,
+            108.33727
+          ],
+          "source_description": "День 1 · район. Метка района. Точное место уточнить поиском по названию. Лучше выбрать одну остановку. 20–40 мин.",
+          "description": "Метка района. Точное место уточнить поиском по названию. Лучше выбрать одну остановку. 20–40 мин.",
+          "kind": "район",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Nam+Ban%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://mapcarta.com/15492852",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 9,
+          "distance_to_anchor": 0.0,
+          "distance_from_previous_poi": 70.1637774765189,
+          "photo": "elephant"
+        },
+        {
+          "name": "Tà Nung — горные пейзажи",
+          "coordinate": [
+            11.9156,
+            108.3587
+          ],
+          "source_description": "День 1 · район. Панорамы и серпантины DT725. Останавливайтесь только в безопасном кармане. 10–15 мин.",
+          "description": "Панорамы и серпантины DT725. Останавливайтесь только в безопасном кармане. 10–15 мин.",
+          "kind": "район",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=T%C3%A0+Nung%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            }
+          ],
+          "anchor": 10,
+          "distance_to_anchor": 0.0,
+          "distance_from_previous_poi": 10.37640114612623,
+          "photo": null
+        }
+      ],
+      "color": "#c69038",
+      "direct_km": 252.20479424812882,
+      "guru": "guru://nav?start=10.7769,106.7009&via=10.957,106.842&via=10.948,107.137&via=11.188,107.345&via=11.383,107.526&via=11.5258,107.7698&via=11.583,108.073&via=11.746,108.369&via=11.82467,108.33727&via=11.9156,108.3587&finish=11.9402,108.4376&mode=motor_scooter&start_navigation=false"
+    },
+    {
+      "number": 2,
+      "title": "Далат → Туихоа",
+      "source_title": "02 — Далат – Туихоа",
+      "source_file": "02_Day_2.kml",
+      "route_name": "V4 02 Scooter - Da Lat to Tuy Hoa",
+      "gpx_description": "QL27C only if open and safe; QL1 via Dien Khanh, Luong Son, Ninh Ich; old Co Ma and Deo Ca passes; no tunnels. Approximate locality/POI coordinates, route points only; verify scooter routing and snap to legal paved public roads.",
+      "historical_km": 287,
+      "historical_time": "8–10 ч",
+      "roads": "QL27C / QL1 / старые перевалы Cổ Mã и Đèo Cả",
+      "summary": "06:00–07:00. 18.12.2026 сообщалось: перевал Khánh Lê открыт 05:00–18:00; перепроверить проезд утром. Тоннели исключить.",
+      "maps": [
+        {
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Da+Lat%2C+Vietnam&destination=Dien+Khanh%2C+Vietnam&waypoints=Khanh+Le+Pass%2C+QL27C%2C+Vietnam%7CKhanh+Vinh%2C+Vietnam&travelmode=driving&avoid=highways%2Cferries",
+          "label": "1. Da Lat → Dien Khanh"
+        },
+        {
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Dien+Khanh%2C+Vietnam&destination=Ninh+Hoa%2C+Vietnam&waypoints=Luong+Son%2C+Vinh+Luong%2C+Vietnam%7CNinh+Ich%2C+Vietnam&travelmode=driving&avoid=highways%2Cferries",
+          "label": "2. Dien Khanh → Ninh Hoa"
+        },
+        {
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Ninh+Hoa%2C+Vietnam&destination=Dai+Lanh%2C+Khanh+Hoa%2C+Vietnam&waypoints=Van+Gia%2C+Vietnam%7CDeo+Co+Ma%2C+Vietnam&travelmode=driving&avoid=highways%2Cferries",
+          "label": "3. Ninh Hoa → Dai Lanh"
+        },
+        {
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Dai+Lanh%2C+Khanh+Hoa%2C+Vietnam&destination=Tuy+Hoa%2C+Vietnam&waypoints=Deo+Ca%2C+Vietnam%7CVung+Ro%2C+Vietnam%7CMui+Dien%2C+Vietnam&travelmode=driving&avoid=highways%2Cferries",
+          "label": "4. Dai Lanh → Tuy Hoa"
+        }
+      ],
+      "points": [
+        {
+          "number": 1,
+          "name": "Далат",
+          "gpx_name": "Da Lat",
+          "coordinate": [
+            11.9402,
+            108.4376
+          ],
+          "gpx_coord_strings": [
+            "11.9402",
+            "108.4376"
+          ],
+          "source_description": "День 2. Контрольная точка 1/16. Старт. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": null
+        },
+        {
+          "number": 2,
+          "name": "Lạc Dương",
+          "gpx_name": "Lac Duong",
+          "coordinate": [
+            12.007,
+            108.449
+          ],
+          "gpx_coord_strings": [
+            "12.007",
+            "108.449"
+          ],
+          "source_description": "День 2. Контрольная точка 2/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 7.530630060551022
+        },
+        {
+          "number": 3,
+          "name": "Khánh Lê ⚠",
+          "gpx_name": "Khanh Le pass - check daytime opening",
+          "coordinate": [
+            12.2034,
+            108.7351
+          ],
+          "gpx_coord_strings": [
+            "12.2034",
+            "108.7351"
+          ],
+          "source_description": "День 2. Контрольная точка 3/16. Проверить открытие до выезда. Последнее сообщение 18.12.2026: 05:00–18:00. При сильном дожде/тумане/оползнях отложить проезд.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "Проверить открытие до выезда. Последнее сообщение 18.12.2026: 05:00–18:00. При сильном дожде/тумане/оползнях отложить проезд.",
+          "warning": true,
+          "photo": "kh-le",
+          "distance_from_previous": 38.00634252415196
+        },
+        {
+          "number": 4,
+          "name": "Khánh Vĩnh",
+          "gpx_name": "Khanh Vinh",
+          "coordinate": [
+            12.276,
+            108.902
+          ],
+          "gpx_coord_strings": [
+            "12.276",
+            "108.902"
+          ],
+          "source_description": "День 2. Контрольная точка 4/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 19.8521055256118
+        },
+        {
+          "number": 5,
+          "name": "Diên Thọ",
+          "gpx_name": "Dien Tho - QL27C",
+          "coordinate": [
+            12.268603,
+            108.983431
+          ],
+          "gpx_coord_strings": [
+            "12.268603",
+            "108.983431"
+          ],
+          "source_description": "День 2. Контрольная точка 5/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "Approximate QL27C corridor; then ordinary QL1A north.",
+          "gpx_ru": "Ориентировочный коридор QL27C; затем на север по обычной QL1A.",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 8.885960792165971
+        },
+        {
+          "number": 6,
+          "name": "Diên Khánh",
+          "gpx_name": "Dien Khanh",
+          "coordinate": [
+            12.2598,
+            109.1
+          ],
+          "gpx_coord_strings": [
+            "12.2598",
+            "109.1"
+          ],
+          "source_description": "День 2. Контрольная точка 6/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 12.703856067864544
+        },
+        {
+          "number": 7,
+          "name": "Lương Sơn",
+          "gpx_name": "Luong Son",
+          "coordinate": [
+            12.33652,
+            109.1996
+          ],
+          "gpx_coord_strings": [
+            "12.33652",
+            "109.1996"
+          ],
+          "source_description": "День 2. Контрольная точка 7/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 13.779243519908055
+        },
+        {
+          "number": 8,
+          "name": "Ninh Ích",
+          "gpx_name": "Ninh Ich - QL1 corridor",
+          "coordinate": [
+            12.3996,
+            109.17373
+          ],
+          "gpx_coord_strings": [
+            "12.3996",
+            "109.17373"
+          ],
+          "source_description": "День 2. Контрольная точка 8/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "Near QL1 school; snap to public road, not school grounds.",
+          "gpx_ru": "Метка рядом со школой у QL1; держаться общественной дороги, не заезжать на территорию школы.",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 7.556063045916177
+        },
+        {
+          "number": 9,
+          "name": "Ninh Hòa",
+          "gpx_name": "Ninh Hoa",
+          "coordinate": [
+            12.49,
+            109.125
+          ],
+          "gpx_coord_strings": [
+            "12.49",
+            "109.125"
+          ],
+          "source_description": "День 2. Контрольная точка 9/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 11.359597006657676
+        },
+        {
+          "number": 10,
+          "name": "Vạn Giã",
+          "gpx_name": "Van Gia",
+          "coordinate": [
+            12.706,
+            109.225
+          ],
+          "gpx_coord_strings": [
+            "12.706",
+            "109.225"
+          ],
+          "source_description": "День 2. Контрольная точка 10/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 26.355877883785382
+        },
+        {
+          "number": 11,
+          "name": "Cổ Mã — старый перевал ⚠",
+          "gpx_name": "Co Ma old pass",
+          "coordinate": [
+            12.81667,
+            109.36667
+          ],
+          "gpx_coord_strings": [
+            "12.81667",
+            "109.36667"
+          ],
+          "source_description": "День 2. Контрольная точка 11/16. Мотоциклам нельзя в тоннель Cổ Mã; использовать только открытую старую дорогу.",
+          "gpx_description": "Approximate pass location; do not enter tunnel.",
+          "gpx_ru": "Ориентировочная точка старого перевала; не въезжать в тоннель.",
+          "note": "Мотоциклам нельзя в тоннель Cổ Mã; использовать только открытую старую дорогу.",
+          "warning": true,
+          "photo": null,
+          "distance_from_previous": 19.684652709754328
+        },
+        {
+          "number": 12,
+          "name": "Đại Lãnh",
+          "gpx_name": "Dai Lanh",
+          "coordinate": [
+            12.8268,
+            109.3586
+          ],
+          "gpx_coord_strings": [
+            "12.8268",
+            "109.3586"
+          ],
+          "source_description": "День 2. Контрольная точка 12/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 1.4263106253461642
+        },
+        {
+          "number": 13,
+          "name": "Đèo Cả — старый перевал ⚠",
+          "gpx_name": "Deo Ca old pass",
+          "coordinate": [
+            12.8711,
+            109.3991
+          ],
+          "gpx_coord_strings": [
+            "12.8711",
+            "109.3991"
+          ],
+          "source_description": "День 2. Контрольная точка 13/16. Тоннель Đèo Cả исключить: старый перевал при открытом проезде.",
+          "gpx_description": "Approximate pass location; do not enter tunnel.",
+          "gpx_ru": "Ориентировочная точка старого перевала; не въезжать в тоннель.",
+          "note": "Тоннель Đèo Cả исключить: старый перевал при открытом проезде.",
+          "warning": true,
+          "photo": "deo-ca",
+          "distance_from_previous": 6.59867970620302
+        },
+        {
+          "number": 14,
+          "name": "Vũng Rô",
+          "gpx_name": "Vung Ro",
+          "coordinate": [
+            12.87125,
+            109.4143
+          ],
+          "gpx_coord_strings": [
+            "12.87125",
+            "109.4143"
+          ],
+          "source_description": "День 2. Контрольная точка 14/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 1.6477815082432623
+        },
+        {
+          "number": 15,
+          "name": "Mũi Điện",
+          "gpx_name": "Mui Dien lighthouse area",
+          "coordinate": [
+            12.896667,
+            109.451667
+          ],
+          "gpx_coord_strings": [
+            "12.896667",
+            "109.451667"
+          ],
+          "source_description": "День 2. Контрольная точка 15/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "Approximate attraction area; park on public access road and walk, do not ride to lighthouse.",
+          "gpx_ru": "Метка района; оставить скутер на разрешённом общественном подъезде и идти пешком, не ехать к маяку.",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 4.938982698921258
+        },
+        {
+          "number": 16,
+          "name": "Туихоа",
+          "gpx_name": "Tuy Hoa",
+          "coordinate": [
+            13.09691,
+            109.3222
+          ],
+          "gpx_coord_strings": [
+            "13.09691",
+            "109.3222"
+          ],
+          "source_description": "День 2. Контрольная точка 16/16. Финиш / ночёвка. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": "tuy-hoa",
+          "distance_from_previous": 26.3161813411646
+        }
+      ],
+      "pois": [
+        {
+          "name": "Đại Lãnh — бухта и пляж",
+          "coordinate": [
+            12.8268,
+            109.3586
+          ],
+          "source_description": "День 2 · район. Перерыв перед старым перевалом. Метка района. 20–30 мин.",
+          "description": "Перерыв перед старым перевалом. Метка района. 20–30 мин.",
+          "kind": "район",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=%C4%90%E1%BA%A1i+L%C3%A3nh%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            }
+          ],
+          "anchor": 12,
+          "distance_to_anchor": 0.0,
+          "distance_from_previous_poi": null,
+          "photo": "dai-lanh"
+        },
+        {
+          "name": "Vũng Rô — бухта",
+          "coordinate": [
+            12.87125,
+            109.4143
+          ],
+          "source_description": "День 2 · район. Рыбацкие лодки и панорамы; стоянка только на публичной дороге. 15–25 мин.",
+          "description": "Рыбацкие лодки и панорамы; стоянка только на публичной дороге. 15–25 мин.",
+          "kind": "район",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=V%C5%A9ng+R%C3%B4%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            }
+          ],
+          "anchor": 14,
+          "distance_to_anchor": 0.0,
+          "distance_from_previous_poi": 7.803376842311667,
+          "photo": "vung-ro"
+        },
+        {
+          "name": "Bãi Môn — пляж",
+          "coordinate": [
+            12.89695,
+            109.45191
+          ],
+          "source_description": "День 2 · POI. Оставить скутер на разрешённой парковке, идти пешком. 20–30 мин.",
+          "description": "Оставить скутер на разрешённой парковке, идти пешком. 20–30 мин.",
+          "kind": "POI",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A3i+M%C3%B4n%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://mapcarta.com/W160203374",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 15,
+          "distance_to_anchor": 0.04103631694488171,
+          "distance_from_previous_poi": 4.978600826994745,
+          "photo": "bai-mon"
+        },
+        {
+          "name": "Mũi Điện — мыс и маяк",
+          "coordinate": [
+            12.896667,
+            109.451667
+          ],
+          "source_description": "День 2 · район. Метка района подъезда к мысу, не проезд к маяку; пеший осмотр 45–75 мин.",
+          "description": "Метка района подъезда к мысу, не проезд к маяку; пеший осмотр 45–75 мин.",
+          "kind": "район",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=M%C5%A9i+%C4%90i%E1%BB%87n%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://paivietnam.vn/en/locations/all-locations/mui-dien-bai-mon-1184",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 15,
+          "distance_to_anchor": 0.0,
+          "distance_from_previous_poi": 0.04103631694488171,
+          "photo": "mui-dien"
+        }
+      ],
+      "color": "#c45d42",
+      "direct_km": 206.64226501624523,
+      "guru": "guru://nav?start=11.9402,108.4376&via=12.007,108.449&via=12.2034,108.7351&via=12.276,108.902&via=12.268603,108.983431&via=12.2598,109.1&via=12.33652,109.1996&via=12.3996,109.17373&via=12.49,109.125&via=12.706,109.225&via=12.81667,109.36667&via=12.8268,109.3586&via=12.8711,109.3991&via=12.87125,109.4143&via=12.896667,109.451667&finish=13.09691,109.3222&mode=motor_scooter&start_navigation=false"
+    },
+    {
+      "number": 3,
+      "title": "Туихоа → Bồng Sơn",
+      "source_title": "03 — Туихоа – Bồng Sơn",
+      "source_file": "03_Day_3.kml",
+      "route_name": "V4 03 Scooter - Tuy Hoa to Bong Son",
+      "gpx_description": "Use coastal QL1D via Xuan Hai and Bai Rang; avoid Cu Mong tunnel; DT639 where paved and open. Approximate locality/POI coordinates, route points only; verify scooter routing and snap to legal paved public roads.",
+      "historical_km": 206,
+      "historical_time": "7–8 ч",
+      "roads": "QL1D / DT639 / QL1",
+      "summary": "07:30–08:00. Через Куинён, Cát Tiến, Đề Gi. DT639 — только открытые участки; новый Lộ Diêu открыт 15.10.2026. При камнепадах или ремонте вернуться на QL1. Избегать Cù Mông.",
+      "maps": [
+        {
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Tuy+Hoa%2C+Vietnam&destination=Song+Cau%2C+Vietnam&waypoints=Dam+O+Loan%2C+Vietnam%7CGanh+Da+Dia%2C+Vietnam&travelmode=driving&avoid=highways%2Cferries",
+          "label": "1. Tuy Hoa → Song Cau"
+        },
+        {
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Song+Cau%2C+Vietnam&destination=Quy+Nhon%2C+Vietnam&waypoints=Xuan+Hai%2C+Song+Cau%2C+Vietnam%7CBai+Xep%2C+Ghenh+Rang%2C+Quy+Nhon%2C+Vietnam&travelmode=driving&avoid=highways%2Cferries",
+          "label": "2. Song Cau → Quy Nhon"
+        },
+        {
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Quy+Nhon%2C+Vietnam&destination=Bong+Son%2C+Hoai+Nhon%2C+Vietnam&waypoints=Cat+Tien%2C+Phu+Cat%2C+Vietnam%7CCang+De+Gi%2C+Phu+Cat%2C+Vietnam%7CDeo+Lo+Dieu%2C+Hoai+Nhon%2C+Vietnam&travelmode=driving&avoid=highways%2Cferries",
+          "label": "3. Quy Nhon → Bong Son"
+        }
+      ],
+      "points": [
+        {
+          "number": 1,
+          "name": "Туихоа",
+          "gpx_name": "Tuy Hoa",
+          "coordinate": [
+            13.09691,
+            109.3222
+          ],
+          "gpx_coord_strings": [
+            "13.09691",
+            "109.3222"
+          ],
+          "source_description": "День 3. Контрольная точка 1/11. Старт. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": null
+        },
+        {
+          "number": 2,
+          "name": "Ô Loan",
+          "gpx_name": "O Loan lagoon",
+          "coordinate": [
+            13.28,
+            109.289
+          ],
+          "gpx_coord_strings": [
+            "13.28",
+            "109.289"
+          ],
+          "source_description": "День 3. Контрольная точка 2/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 20.673557987318055
+        },
+        {
+          "number": 3,
+          "name": "Gành Đá Đĩa",
+          "gpx_name": "Ganh Da Dia",
+          "coordinate": [
+            13.357058,
+            109.294089
+          ],
+          "gpx_coord_strings": [
+            "13.357058",
+            "109.294089"
+          ],
+          "source_description": "День 3. Контрольная точка 3/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 8.586146079832657
+        },
+        {
+          "number": 4,
+          "name": "Sông Cầu",
+          "gpx_name": "Song Cau",
+          "coordinate": [
+            13.45,
+            109.22
+          ],
+          "gpx_coord_strings": [
+            "13.45",
+            "109.22"
+          ],
+          "source_description": "День 3. Контрольная точка 4/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 13.07780535399034
+        },
+        {
+          "number": 5,
+          "name": "Xuân Hải (QL1D)",
+          "gpx_name": "QL1D - Xuan Hai south",
+          "coordinate": [
+            13.569444444444445,
+            109.24361111111111
+          ],
+          "gpx_coord_strings": [
+            "13.569444444444445",
+            "109.24361111111111"
+          ],
+          "source_description": "День 3. Контрольная точка 5/11. Проверить QL1D. Не ехать через тоннель Cù Mông.",
+          "gpx_description": "Road endpoint from official geographic gazetteer; coastal route, not Cu Mong tunnel.",
+          "gpx_ru": "Точка дороги из географического справочника; прибрежный маршрут, не тоннель Cù Mông.",
+          "note": "Проверить QL1D. Не ехать через тоннель Cù Mông.",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 13.524739293715003
+        },
+        {
+          "number": 6,
+          "name": "Bãi Rạng (QL1D)",
+          "gpx_name": "QL1D - Bai Rang bridge",
+          "coordinate": [
+            13.655833333333334,
+            109.22472222222223
+          ],
+          "gpx_coord_strings": [
+            "13.655833333333334",
+            "109.22472222222223"
+          ],
+          "source_description": "День 3. Контрольная точка 6/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "Bridge checkpoint from official geographic gazetteer.",
+          "gpx_ru": "Контрольная точка моста из географического справочника.",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 9.82052551200625
+        },
+        {
+          "number": 7,
+          "name": "Bãi Xép",
+          "gpx_name": "Bai Xep coastal access QL1D",
+          "coordinate": [
+            13.6846256,
+            109.231308
+          ],
+          "gpx_coord_strings": [
+            "13.6846256",
+            "109.231308"
+          ],
+          "source_description": "День 3. Контрольная точка 7/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "Beach locality; stay on paved QL1D or use signed access only.",
+          "gpx_ru": "Пляжный район; держаться асфальтированной QL1D или использовать обозначенный разрешённый съезд.",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 3.2796792151571736
+        },
+        {
+          "number": 8,
+          "name": "Куинён",
+          "gpx_name": "Quy Nhon",
+          "coordinate": [
+            13.782,
+            109.219
+          ],
+          "gpx_coord_strings": [
+            "13.782",
+            "109.219"
+          ],
+          "source_description": "День 3. Контрольная точка 8/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 10.908868009263195
+        },
+        {
+          "number": 9,
+          "name": "Cát Tiến",
+          "gpx_name": "Cat Tien - coastal corridor",
+          "coordinate": [
+            13.9498,
+            109.2236
+          ],
+          "gpx_coord_strings": [
+            "13.9498",
+            "109.2236"
+          ],
+          "source_description": "День 3. Контрольная точка 9/11. На DT639 у Cát Tiến сообщалось о камнепадах и оползневом риске.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "На DT639 у Cát Tiến сообщалось о камнепадах и оползневом риске.",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 18.665141619853223
+        },
+        {
+          "number": 10,
+          "name": "Đề Gi ⚠",
+          "gpx_name": "De Gi harbour area",
+          "coordinate": [
+            14.12604,
+            109.20383
+          ],
+          "gpx_coord_strings": [
+            "14.12604",
+            "109.20383"
+          ],
+          "source_description": "День 3. Контрольная точка 10/11. Дорожные работы у Đề Gi; при непроезде использовать обычную QL1. Не заезжать на причал.",
+          "gpx_description": "Pier is a POI; use public approach road only; do not ride onto pier.",
+          "gpx_ru": "Причал — достопримечательность; только общественный подъезд, не выезжать на причал.",
+          "note": "Дорожные работы у Đề Gi; при непроезде использовать обычную QL1. Не заезжать на причал.",
+          "warning": true,
+          "photo": null,
+          "distance_from_previous": 19.71272498664328
+        },
+        {
+          "number": 11,
+          "name": "Bồng Sơn",
+          "gpx_name": "Bong Son",
+          "coordinate": [
+            14.43413,
+            109.01772
+          ],
+          "gpx_coord_strings": [
+            "14.43413",
+            "109.01772"
+          ],
+          "source_description": "День 3. Контрольная точка 11/11. Финиш / ночёвка. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 39.69662753005416
+        }
+      ],
+      "pois": [
+        {
+          "name": "Ô Loan — вид на лагуну",
+          "coordinate": [
+            13.26857,
+            109.25136
+          ],
+          "source_description": "День 3 · POI. Смотровая точка на лагуну. 10–15 мин.",
+          "description": "Смотровая точка на лагуну. 10–15 мин.",
+          "kind": "POI",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=%C3%94+Loan%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://mapcarta.com/N11779827836",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 2,
+          "distance_to_anchor": 4.267225360932595,
+          "distance_from_previous_poi": null,
+          "photo": "o-loan"
+        },
+        {
+          "name": "Gành Đá Đĩa — базальтовые колонны",
+          "coordinate": [
+            13.35419,
+            109.29363
+          ],
+          "source_description": "День 3 · POI. Главная природная остановка. Парковка у входа; не выезжать на скалы. 45–60 мин.",
+          "description": "Главная природная остановка. Парковка у входа; не выезжать на скалы. 45–60 мин.",
+          "kind": "POI",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=G%C3%A0nh+%C4%90%C3%A1+%C4%90%C4%A9a%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://mapcarta.com/W1229067977",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 3,
+          "distance_to_anchor": 0.3227505614369931,
+          "distance_from_previous_poi": 10.562255470258057,
+          "photo": "ganh-da-dia"
+        },
+        {
+          "name": "Bãi Xép — рыбацкая деревня",
+          "coordinate": [
+            13.6846256,
+            109.231308
+          ],
+          "source_description": "День 3 · POI. Пляж к югу от Куинёна; заезд только по разрешённым улицам. 15–25 мин.",
+          "description": "Пляж к югу от Куинёна; заезд только по разрешённым улицам. 15–25 мин.",
+          "kind": "POI",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A3i+X%C3%A9p%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://swimfinder.net/places/bai-xep-quy-nhon/",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 7,
+          "distance_to_anchor": 0.0,
+          "distance_from_previous_poi": 37.355497047331056,
+          "photo": null
+        },
+        {
+          "name": "Куинён — остановка на обед",
+          "coordinate": [
+            13.782,
+            109.219
+          ],
+          "source_description": "День 3 · район. Городская остановка, набережная по желанию; затем едем дальше. 40–60 мин.",
+          "description": "Городская остановка, набережная по желанию; затем едем дальше. 40–60 мин.",
+          "kind": "район",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=%D0%9A%D1%83%D0%B8%D0%BD%D1%91%D0%BD%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            }
+          ],
+          "anchor": 8,
+          "distance_to_anchor": 0.0,
+          "distance_from_previous_poi": 10.908868009263195,
+          "photo": "quy-nhon"
+        },
+        {
+          "name": "Đề Gi — гавань",
+          "coordinate": [
+            14.12604,
+            109.20383
+          ],
+          "source_description": "День 3 · POI. Виды на гавань; парковаться на общественной дороге, не на причале. 15–25 мин.",
+          "description": "Виды на гавань; парковаться на общественной дороге, не на причале. 15–25 мин.",
+          "kind": "POI",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=%C4%90%E1%BB%81+Gi%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://mapcarta.com/vi/W1545968701",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 10,
+          "distance_to_anchor": 0.0,
+          "distance_from_previous_poi": 38.29056598333302,
+          "photo": null
+        }
+      ],
+      "color": "#40865c",
+      "direct_km": 157.94581558783335,
+      "guru": "guru://nav?start=13.09691,109.3222&via=13.28,109.289&via=13.357058,109.294089&via=13.45,109.22&via=13.569444444444445,109.24361111111111&via=13.655833333333334,109.22472222222223&via=13.6846256,109.231308&via=13.782,109.219&via=13.9498,109.2236&via=14.12604,109.20383&finish=14.43413,109.01772&mode=motor_scooter&start_navigation=false"
+    },
+    {
+      "number": 4,
+      "title": "Bồng Sơn → Дананг",
+      "source_title": "04 — Bồng Sơn – Дананг",
+      "source_file": "04_Day_4.kml",
+      "route_name": "V4 04 Scooter - Bong Son to Da Nang",
+      "gpx_description": "Ordinary QL1 via Sa Huynh and Quang Ngai, then Tam Thanh and Vo Chi Cong coastal corridor. Avoid CT01. Approximate locality/POI coordinates, route points only; verify scooter routing and snap to legal paved public roads.",
+      "historical_km": 225,
+      "historical_time": "7–8 ч",
+      "roads": "QL1 / Võ Chí Công / прибрежные дороги",
+      "summary": "08:00. Quảng Ngãi — обед и топливо, Tam Thanh — остановка. CT01 исключить; при закрытом побережье вернуться на QL1.",
+      "maps": [
+        {
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Bong+Son%2C+Hoai+Nhon%2C+Vietnam&destination=Nui+Thanh%2C+Vietnam&waypoints=Sa+Huynh%2C+Vietnam%7CQuang+Ngai%2C+Vietnam%7CChau+O%2C+Binh+Son%2C+Vietnam&travelmode=driving&avoid=highways%2Cferries",
+          "label": "1. Bong Son → Nui Thanh"
+        },
+        {
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Nui+Thanh%2C+Vietnam&destination=Da+Nang%2C+Vietnam&waypoints=Tam+Thanh+mural+village%2C+Vietnam%7CCau+Cua+Dai%2C+Hoi+An%2C+Vietnam%7CCua+Dai+Beach%2C+Hoi+An%2C+Vietnam&travelmode=driving&avoid=highways%2Cferries",
+          "label": "2. Nui Thanh → Da Nang"
+        }
+      ],
+      "points": [
+        {
+          "number": 1,
+          "name": "Bồng Sơn",
+          "gpx_name": "Bong Son",
+          "coordinate": [
+            14.43413,
+            109.01772
+          ],
+          "gpx_coord_strings": [
+            "14.43413",
+            "109.01772"
+          ],
+          "source_description": "День 4. Контрольная точка 1/8. Старт. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": null
+        },
+        {
+          "number": 2,
+          "name": "Sa Huỳnh",
+          "gpx_name": "Sa Huynh",
+          "coordinate": [
+            14.67672,
+            109.06581
+          ],
+          "gpx_coord_strings": [
+            "14.67672",
+            "109.06581"
+          ],
+          "source_description": "День 4. Контрольная точка 2/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": "sa-huynh",
+          "distance_from_previous": 27.46686970346459
+        },
+        {
+          "number": 3,
+          "name": "Quảng Ngãi",
+          "gpx_name": "Quang Ngai",
+          "coordinate": [
+            15.121,
+            108.804
+          ],
+          "gpx_coord_strings": [
+            "15.121",
+            "108.804"
+          ],
+          "source_description": "День 4. Контрольная точка 3/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 56.85076187675852
+        },
+        {
+          "number": 4,
+          "name": "Châu Ổ",
+          "gpx_name": "Chau O - Binh Son QL1A",
+          "coordinate": [
+            15.305,
+            108.769
+          ],
+          "gpx_coord_strings": [
+            "15.305",
+            "108.769"
+          ],
+          "source_description": "День 4. Контрольная точка 4/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "Approximate town centre; use ordinary QL1A.",
+          "gpx_ru": "Ориентировочная метка центра населённого пункта; обычная QL1A.",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 20.80169840714433
+        },
+        {
+          "number": 5,
+          "name": "Núi Thành",
+          "gpx_name": "Nui Thanh - QL1A",
+          "coordinate": [
+            15.429,
+            108.654
+          ],
+          "gpx_coord_strings": [
+            "15.429",
+            "108.654"
+          ],
+          "source_description": "День 4. Контрольная точка 5/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "Approximate town centre; use ordinary QL1A.",
+          "gpx_ru": "Ориентировочная метка центра населённого пункта; обычная QL1A.",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 18.497281587121588
+        },
+        {
+          "number": 6,
+          "name": "Tam Thanh",
+          "gpx_name": "Tam Thanh mural village",
+          "coordinate": [
+            15.5973,
+            108.5477
+          ],
+          "gpx_coord_strings": [
+            "15.5973",
+            "108.5477"
+          ],
+          "source_description": "День 4. Контрольная точка 6/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 21.907477285584175
+        },
+        {
+          "number": 7,
+          "name": "Cửa Đại / Хойан",
+          "gpx_name": "Cua Dai - Hoi An",
+          "coordinate": [
+            15.8935,
+            108.3753
+          ],
+          "gpx_coord_strings": [
+            "15.8935",
+            "108.3753"
+          ],
+          "source_description": "День 4. Контрольная точка 7/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": null,
+          "distance_from_previous": 37.75191247026551
+        },
+        {
+          "number": 8,
+          "name": "Дананг",
+          "gpx_name": "Da Nang",
+          "coordinate": [
+            16.047,
+            108.206
+          ],
+          "gpx_coord_strings": [
+            "16.047",
+            "108.206"
+          ],
+          "source_description": "День 4. Контрольная точка 8/8. Финиш / ночёвка. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.",
+          "gpx_description": "",
+          "gpx_ru": "",
+          "note": "",
+          "warning": false,
+          "photo": "da-nang",
+          "distance_from_previous": 24.87763204891594
+        }
+      ],
+      "pois": [
+        {
+          "name": "Sa Huỳnh — соляные поля",
+          "coordinate": [
+            14.68845,
+            109.06624
+          ],
+          "source_description": "День 4 · POI. Вид на соляные поля; активная добыча в декабре не гарантирована. 15–25 мин.",
+          "description": "Вид на соляные поля; активная добыча в декабре не гарантирована. 15–25 мин.",
+          "kind": "POI",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Sa+Hu%E1%BB%B3nh%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://mapcarta.com/W1183443590",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 2,
+          "distance_to_anchor": 1.3051381151715211,
+          "distance_from_previous_poi": null,
+          "photo": null
+        },
+        {
+          "name": "Tam Thanh — расписная деревня",
+          "coordinate": [
+            15.5973,
+            108.5477
+          ],
+          "source_description": "День 4 · POI. Муралы на домах, осмотр пешком. 30–45 мин.",
+          "description": "Муралы на домах, осмотр пешком. 30–45 мин.",
+          "kind": "POI",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Tam+Thanh%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://nextbylocal.com/stories/tam-thanh-mural-village",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 6,
+          "distance_to_anchor": 0.0,
+          "distance_from_previous_poi": 115.37190425689057,
+          "photo": null
+        },
+        {
+          "name": "Cửa Đại — пляж",
+          "coordinate": [
+            15.90319,
+            108.35723
+          ],
+          "source_description": "День 4 · POI. Берег и море, короткая остановка. 15–20 мин.",
+          "description": "Берег и море, короткая остановка. 15–20 мин.",
+          "kind": "POI",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=C%E1%BB%ADa+%C4%90%E1%BA%A1i%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://mapcarta.com/N5403993021",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 7,
+          "distance_to_anchor": 2.2125280713988404,
+          "distance_from_previous_poi": 39.653841648729,
+          "photo": "cua-dai"
+        },
+        {
+          "name": "Хойан — старый город (опционально)",
+          "coordinate": [
+            15.87713,
+            108.32866
+          ],
+          "source_description": "День 4 · POI. Лучше отдельная прогулка, ограничения в пешеходных зонах. 1–3 ч.",
+          "description": "Лучше отдельная прогулка, ограничения в пешеходных зонах. 1–3 ч.",
+          "kind": "POI",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=%D0%A5%D0%BE%D0%B9%D0%B0%D0%BD%2C+Vietnam",
+              "label": "Найти место в Google Maps"
+            },
+            {
+              "url": "https://mapcarta.com/N4601279489",
+              "label": "Источник координат/описания"
+            }
+          ],
+          "anchor": 7,
+          "distance_to_anchor": 5.309837781607188,
+          "distance_from_previous_poi": 4.211021213502813,
+          "photo": "hoi-an"
+        }
+      ],
+      "color": "#3c79a4",
+      "direct_km": 208.15363337925464,
+      "guru": "guru://nav?start=14.43413,109.01772&via=14.67672,109.06581&via=15.121,108.804&via=15.305,108.769&via=15.429,108.654&via=15.5973,108.5477&via=15.8935,108.3753&finish=16.047,108.206&mode=motor_scooter&start_navigation=false"
+    }
+  ]
+}

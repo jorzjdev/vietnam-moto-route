@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>01 — Хошимин – Далат</name>
+    <description>Четыре этапа, 1060 км по прежнему автомобильному расчёту. Линии — условные связи контрольных точек GPX V4, НЕ дорожный трек и НЕ инструкция движения. Местные запреты, закрытия, знаки и фактический проезд проверить на месте. 21.12.2026.</description>
+    <Style id="day1">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bf2895d1</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="warn">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bf2530d9</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Placemark>
+      <name>День 1 • 342 км • СХЕМА (не дорожный трек)</name>
+      <description>342 км | 10–11 ч&lt;br&gt;QL1 / QL20 / QL27 / DT725&lt;br&gt;06:00. Через Bảo Lộc, Di Linh, Nam Ban и Tà Nung. Не CT01 и не Liên Khương–Prenn.&lt;br&gt;&lt;b&gt;Google Maps (авто, только просмотр):&lt;/b&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Ho+Chi+Minh+City%2C+Vietnam&amp;amp;destination=Bao+Loc%2C+Vietnam&amp;amp;waypoints=Bien+Hoa%2C+Vietnam%7CDau+Giay%2C+Vietnam%7CMadagui%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;1. Ho Chi Minh City → Bao Loc&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Bao+Loc%2C+Vietnam&amp;amp;destination=Da+Lat%2C+Vietnam&amp;amp;waypoints=Di+Linh%2C+Vietnam%7CNam+Ban%2C+Vietnam%7CTa+Nung%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;2. Bao Loc → Da Lat&lt;/a&gt;&lt;br&gt;Открывать только как подсказку. Не следовать по линии; проверять знаки, покрытие и ограничения.</description>
+      <styleUrl>#day1</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>106.7009,10.7769,0 106.842,10.957,0 107.137,10.948,0 107.345,11.188,0 107.526,11.383,0 107.7698,11.5258,0 108.073,11.583,0 108.369,11.746,0 108.33727,11.82467,0 108.3587,11.9156,0 108.4376,11.9402,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>1.01 Хошимин</name>
+      <description>День 1. Контрольная точка 1/11. Старт. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=10.7769%2C106.7009"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day1</styleUrl>
+      <Point>
+        <coordinates>106.7009000,10.7769000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1.02 Biên Hòa</name>
+      <description>День 1. Контрольная точка 2/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=10.957%2C106.842"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day1</styleUrl>
+      <Point>
+        <coordinates>106.8420000,10.9570000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1.03 Dầu Giây</name>
+      <description>День 1. Контрольная точка 3/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=10.948%2C107.137"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day1</styleUrl>
+      <Point>
+        <coordinates>107.1370000,10.9480000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1.04 Định Quán</name>
+      <description>День 1. Контрольная точка 4/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.188%2C107.345"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day1</styleUrl>
+      <Point>
+        <coordinates>107.3450000,11.1880000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1.05 Madagui</name>
+      <description>День 1. Контрольная точка 5/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.383%2C107.526"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day1</styleUrl>
+      <Point>
+        <coordinates>107.5260000,11.3830000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1.06 Bảo Lộc</name>
+      <description>День 1. Контрольная точка 6/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.5258%2C107.7698"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day1</styleUrl>
+      <Point>
+        <coordinates>107.7698000,11.5258000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1.07 Di Linh</name>
+      <description>День 1. Контрольная точка 7/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.583%2C108.073"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day1</styleUrl>
+      <Point>
+        <coordinates>108.0730000,11.5830000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1.08 Liên Nghĩa</name>
+      <description>День 1. Контрольная точка 8/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.746%2C108.369"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day1</styleUrl>
+      <Point>
+        <coordinates>108.3690000,11.7460000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1.09 Nam Ban</name>
+      <description>День 1. Контрольная точка 9/11. Обычная QL27/DT725. Не въезд на скоростную дорогу Liên Khương–Prenn.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.82467%2C108.33727"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#warn</styleUrl>
+      <Point>
+        <coordinates>108.3372700,11.8246700,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1.10 Tà Nung</name>
+      <description>День 1. Контрольная точка 10/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.9156%2C108.3587"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day1</styleUrl>
+      <Point>
+        <coordinates>108.3587000,11.9156000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1.11 Далат</name>
+      <description>День 1. Контрольная точка 11/11. Финиш / ночёвка. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.9402%2C108.4376"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day1</styleUrl>
+      <Point>
+        <coordinates>108.4376000,11.9402000,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

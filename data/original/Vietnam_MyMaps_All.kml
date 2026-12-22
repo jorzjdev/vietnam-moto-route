@@ -1,0 +1,646 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Вьетнам на скутере: Хошимин — Дананг</name>
+    <description>Четыре этапа, 1060 км по прежнему автомобильному расчёту. Линии — условные связи контрольных точек GPX V4, НЕ дорожный трек и НЕ инструкция движения. Местные запреты, закрытия, знаки и фактический проезд проверить на месте. 21.12.2026.</description>
+    <Style id="day1">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bf2895d1</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="day2">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bf2e76ee</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="day3">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bf428924</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="day4">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bfb57828</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="poi">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/purple-stars.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bfad448e</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="warn">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bf2530d9</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Folder>
+      <name>01 — Хошимин – Далат</name>
+      <description>342 км; 10–11 ч; QL1 / QL20 / QL27 / DT725. 06:00. Через Bảo Lộc, Di Linh, Nam Ban и Tà Nung. Не CT01 и не Liên Khương–Prenn.</description>
+      <Placemark>
+        <name>День 1 • 342 км • СХЕМА (не дорожный трек)</name>
+        <description>342 км | 10–11 ч&lt;br&gt;QL1 / QL20 / QL27 / DT725&lt;br&gt;06:00. Через Bảo Lộc, Di Linh, Nam Ban и Tà Nung. Не CT01 и не Liên Khương–Prenn.&lt;br&gt;&lt;b&gt;Google Maps (авто, только просмотр):&lt;/b&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Ho+Chi+Minh+City%2C+Vietnam&amp;amp;destination=Bao+Loc%2C+Vietnam&amp;amp;waypoints=Bien+Hoa%2C+Vietnam%7CDau+Giay%2C+Vietnam%7CMadagui%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;1. Ho Chi Minh City → Bao Loc&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Bao+Loc%2C+Vietnam&amp;amp;destination=Da+Lat%2C+Vietnam&amp;amp;waypoints=Di+Linh%2C+Vietnam%7CNam+Ban%2C+Vietnam%7CTa+Nung%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;2. Bao Loc → Da Lat&lt;/a&gt;&lt;br&gt;Открывать только как подсказку. Не следовать по линии; проверять знаки, покрытие и ограничения.</description>
+        <styleUrl>#day1</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>106.7009,10.7769,0 106.842,10.957,0 107.137,10.948,0 107.345,11.188,0 107.526,11.383,0 107.7698,11.5258,0 108.073,11.583,0 108.369,11.746,0 108.33727,11.82467,0 108.3587,11.9156,0 108.4376,11.9402,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>1.01 Хошимин</name>
+        <description>День 1. Контрольная точка 1/11. Старт. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=10.7769%2C106.7009"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day1</styleUrl>
+        <Point>
+          <coordinates>106.7009000,10.7769000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1.02 Biên Hòa</name>
+        <description>День 1. Контрольная точка 2/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=10.957%2C106.842"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day1</styleUrl>
+        <Point>
+          <coordinates>106.8420000,10.9570000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1.03 Dầu Giây</name>
+        <description>День 1. Контрольная точка 3/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=10.948%2C107.137"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day1</styleUrl>
+        <Point>
+          <coordinates>107.1370000,10.9480000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1.04 Định Quán</name>
+        <description>День 1. Контрольная точка 4/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.188%2C107.345"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day1</styleUrl>
+        <Point>
+          <coordinates>107.3450000,11.1880000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1.05 Madagui</name>
+        <description>День 1. Контрольная точка 5/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.383%2C107.526"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day1</styleUrl>
+        <Point>
+          <coordinates>107.5260000,11.3830000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1.06 Bảo Lộc</name>
+        <description>День 1. Контрольная точка 6/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.5258%2C107.7698"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day1</styleUrl>
+        <Point>
+          <coordinates>107.7698000,11.5258000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1.07 Di Linh</name>
+        <description>День 1. Контрольная точка 7/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.583%2C108.073"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day1</styleUrl>
+        <Point>
+          <coordinates>108.0730000,11.5830000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1.08 Liên Nghĩa</name>
+        <description>День 1. Контрольная точка 8/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.746%2C108.369"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day1</styleUrl>
+        <Point>
+          <coordinates>108.3690000,11.7460000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1.09 Nam Ban</name>
+        <description>День 1. Контрольная точка 9/11. Обычная QL27/DT725. Не въезд на скоростную дорогу Liên Khương–Prenn.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.82467%2C108.33727"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#warn</styleUrl>
+        <Point>
+          <coordinates>108.3372700,11.8246700,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1.10 Tà Nung</name>
+        <description>День 1. Контрольная точка 10/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.9156%2C108.3587"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day1</styleUrl>
+        <Point>
+          <coordinates>108.3587000,11.9156000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1.11 Далат</name>
+        <description>День 1. Контрольная точка 11/11. Финиш / ночёвка. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.9402%2C108.4376"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day1</styleUrl>
+        <Point>
+          <coordinates>108.4376000,11.9402000,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>02 — Далат – Туихоа</name>
+      <description>287 км; 8–10 ч; QL27C / QL1 / старые перевалы Cổ Mã и Đèo Cả. 06:00–07:00. 18.12.2026 сообщалось: перевал Khánh Lê открыт 05:00–18:00; перепроверить проезд утром. Тоннели исключить.</description>
+      <Placemark>
+        <name>День 2 • 287 км • СХЕМА (не дорожный трек)</name>
+        <description>287 км | 8–10 ч&lt;br&gt;QL27C / QL1 / старые перевалы Cổ Mã и Đèo Cả&lt;br&gt;06:00–07:00. 18.12.2026 сообщалось: перевал Khánh Lê открыт 05:00–18:00; перепроверить проезд утром. Тоннели исключить.&lt;br&gt;&lt;b&gt;Google Maps (авто, только просмотр):&lt;/b&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Da+Lat%2C+Vietnam&amp;amp;destination=Dien+Khanh%2C+Vietnam&amp;amp;waypoints=Khanh+Le+Pass%2C+QL27C%2C+Vietnam%7CKhanh+Vinh%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;1. Da Lat → Dien Khanh&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Dien+Khanh%2C+Vietnam&amp;amp;destination=Ninh+Hoa%2C+Vietnam&amp;amp;waypoints=Luong+Son%2C+Vinh+Luong%2C+Vietnam%7CNinh+Ich%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;2. Dien Khanh → Ninh Hoa&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Ninh+Hoa%2C+Vietnam&amp;amp;destination=Dai+Lanh%2C+Khanh+Hoa%2C+Vietnam&amp;amp;waypoints=Van+Gia%2C+Vietnam%7CDeo+Co+Ma%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;3. Ninh Hoa → Dai Lanh&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Dai+Lanh%2C+Khanh+Hoa%2C+Vietnam&amp;amp;destination=Tuy+Hoa%2C+Vietnam&amp;amp;waypoints=Deo+Ca%2C+Vietnam%7CVung+Ro%2C+Vietnam%7CMui+Dien%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;4. Dai Lanh → Tuy Hoa&lt;/a&gt;&lt;br&gt;Открывать только как подсказку. Не следовать по линии; проверять знаки, покрытие и ограничения.</description>
+        <styleUrl>#day2</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>108.4376,11.9402,0 108.449,12.007,0 108.7351,12.2034,0 108.902,12.276,0 108.983431,12.268603,0 109.1,12.2598,0 109.1996,12.33652,0 109.17373,12.3996,0 109.125,12.49,0 109.225,12.706,0 109.36667,12.81667,0 109.3586,12.8268,0 109.3991,12.8711,0 109.4143,12.87125,0 109.451667,12.896667,0 109.3222,13.09691,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>2.01 Далат</name>
+        <description>День 2. Контрольная точка 1/16. Старт. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=11.9402%2C108.4376"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>108.4376000,11.9402000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.02 Lạc Dương</name>
+        <description>День 2. Контрольная точка 2/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.007%2C108.449"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>108.4490000,12.0070000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.03 Khánh Lê ⚠</name>
+        <description>День 2. Контрольная точка 3/16. Проверить открытие до выезда. Последнее сообщение 18.12.2026: 05:00–18:00. При сильном дожде/тумане/оползнях отложить проезд.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.2034%2C108.7351"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#warn</styleUrl>
+        <Point>
+          <coordinates>108.7351000,12.2034000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.04 Khánh Vĩnh</name>
+        <description>День 2. Контрольная точка 4/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.276%2C108.902"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>108.9020000,12.2760000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.05 Diên Thọ</name>
+        <description>День 2. Контрольная точка 5/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.268603%2C108.983431"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>108.9834310,12.2686030,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.06 Diên Khánh</name>
+        <description>День 2. Контрольная точка 6/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.2598%2C109.1"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>109.1000000,12.2598000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.07 Lương Sơn</name>
+        <description>День 2. Контрольная точка 7/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.33652%2C109.1996"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>109.1996000,12.3365200,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.08 Ninh Ích</name>
+        <description>День 2. Контрольная точка 8/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.3996%2C109.17373"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>109.1737300,12.3996000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.09 Ninh Hòa</name>
+        <description>День 2. Контрольная точка 9/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.49%2C109.125"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>109.1250000,12.4900000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.10 Vạn Giã</name>
+        <description>День 2. Контрольная точка 10/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.706%2C109.225"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>109.2250000,12.7060000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.11 Cổ Mã — старый перевал ⚠</name>
+        <description>День 2. Контрольная точка 11/16. Мотоциклам нельзя в тоннель Cổ Mã; использовать только открытую старую дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.81667%2C109.36667"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#warn</styleUrl>
+        <Point>
+          <coordinates>109.3666700,12.8166700,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.12 Đại Lãnh</name>
+        <description>День 2. Контрольная точка 12/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.8268%2C109.3586"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>109.3586000,12.8268000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.13 Đèo Cả — старый перевал ⚠</name>
+        <description>День 2. Контрольная точка 13/16. Тоннель Đèo Cả исключить: старый перевал при открытом проезде.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.8711%2C109.3991"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#warn</styleUrl>
+        <Point>
+          <coordinates>109.3991000,12.8711000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.14 Vũng Rô</name>
+        <description>День 2. Контрольная точка 14/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.87125%2C109.4143"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>109.4143000,12.8712500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.15 Mũi Điện</name>
+        <description>День 2. Контрольная точка 15/16. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=12.896667%2C109.451667"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>109.4516670,12.8966670,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2.16 Туихоа</name>
+        <description>День 2. Контрольная точка 16/16. Финиш / ночёвка. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.09691%2C109.3222"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day2</styleUrl>
+        <Point>
+          <coordinates>109.3222000,13.0969100,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>03 — Туихоа – Bồng Sơn</name>
+      <description>206 км; 7–8 ч; QL1D / DT639 / QL1. 07:30–08:00. Через Куинён, Cát Tiến, Đề Gi. DT639 — только открытые участки; новый Lộ Diêu открыт 15.10.2026. При камнепадах или ремонте вернуться на QL1. Избегать Cù Mông.</description>
+      <Placemark>
+        <name>День 3 • 206 км • СХЕМА (не дорожный трек)</name>
+        <description>206 км | 7–8 ч&lt;br&gt;QL1D / DT639 / QL1&lt;br&gt;07:30–08:00. Через Куинён, Cát Tiến, Đề Gi. DT639 — только открытые участки; новый Lộ Diêu открыт 15.10.2026. При камнепадах или ремонте вернуться на QL1. Избегать Cù Mông.&lt;br&gt;&lt;b&gt;Google Maps (авто, только просмотр):&lt;/b&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Tuy+Hoa%2C+Vietnam&amp;amp;destination=Song+Cau%2C+Vietnam&amp;amp;waypoints=Dam+O+Loan%2C+Vietnam%7CGanh+Da+Dia%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;1. Tuy Hoa → Song Cau&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Song+Cau%2C+Vietnam&amp;amp;destination=Quy+Nhon%2C+Vietnam&amp;amp;waypoints=Xuan+Hai%2C+Song+Cau%2C+Vietnam%7CBai+Xep%2C+Ghenh+Rang%2C+Quy+Nhon%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;2. Song Cau → Quy Nhon&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Quy+Nhon%2C+Vietnam&amp;amp;destination=Bong+Son%2C+Hoai+Nhon%2C+Vietnam&amp;amp;waypoints=Cat+Tien%2C+Phu+Cat%2C+Vietnam%7CCang+De+Gi%2C+Phu+Cat%2C+Vietnam%7CDeo+Lo+Dieu%2C+Hoai+Nhon%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;3. Quy Nhon → Bong Son&lt;/a&gt;&lt;br&gt;Открывать только как подсказку. Не следовать по линии; проверять знаки, покрытие и ограничения.</description>
+        <styleUrl>#day3</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>109.3222,13.09691,0 109.289,13.28,0 109.294089,13.357058,0 109.22,13.45,0 109.24361111111111,13.569444444444445,0 109.22472222222223,13.655833333333334,0 109.231308,13.6846256,0 109.219,13.782,0 109.2236,13.9498,0 109.20383,14.12604,0 109.01772,14.43413,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>3.01 Туихоа</name>
+        <description>День 3. Контрольная точка 1/11. Старт. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.09691%2C109.3222"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day3</styleUrl>
+        <Point>
+          <coordinates>109.3222000,13.0969100,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3.02 Ô Loan</name>
+        <description>День 3. Контрольная точка 2/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.28%2C109.289"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day3</styleUrl>
+        <Point>
+          <coordinates>109.2890000,13.2800000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3.03 Gành Đá Đĩa</name>
+        <description>День 3. Контрольная точка 3/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.357058%2C109.294089"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day3</styleUrl>
+        <Point>
+          <coordinates>109.2940890,13.3570580,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3.04 Sông Cầu</name>
+        <description>День 3. Контрольная точка 4/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.45%2C109.22"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day3</styleUrl>
+        <Point>
+          <coordinates>109.2200000,13.4500000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3.05 Xuân Hải (QL1D)</name>
+        <description>День 3. Контрольная точка 5/11. Проверить QL1D. Не ехать через тоннель Cù Mông.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.569444444444445%2C109.24361111111111"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#warn</styleUrl>
+        <Point>
+          <coordinates>109.2436111,13.5694444,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3.06 Bãi Rạng (QL1D)</name>
+        <description>День 3. Контрольная точка 6/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.655833333333334%2C109.22472222222223"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day3</styleUrl>
+        <Point>
+          <coordinates>109.2247222,13.6558333,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3.07 Bãi Xép</name>
+        <description>День 3. Контрольная точка 7/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.6846256%2C109.231308"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day3</styleUrl>
+        <Point>
+          <coordinates>109.2313080,13.6846256,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3.08 Куинён</name>
+        <description>День 3. Контрольная точка 8/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.782%2C109.219"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day3</styleUrl>
+        <Point>
+          <coordinates>109.2190000,13.7820000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3.09 Cát Tiến</name>
+        <description>День 3. Контрольная точка 9/11. На DT639 у Cát Tiến сообщалось о камнепадах и оползневом риске.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.9498%2C109.2236"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#warn</styleUrl>
+        <Point>
+          <coordinates>109.2236000,13.9498000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3.10 Đề Gi ⚠</name>
+        <description>День 3. Контрольная точка 10/11. Дорожные работы у Đề Gi; при непроезде использовать обычную QL1. Не заезжать на причал.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=14.12604%2C109.20383"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#warn</styleUrl>
+        <Point>
+          <coordinates>109.2038300,14.1260400,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3.11 Bồng Sơn</name>
+        <description>День 3. Контрольная точка 11/11. Финиш / ночёвка. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=14.43413%2C109.01772"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day3</styleUrl>
+        <Point>
+          <coordinates>109.0177200,14.4341300,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>04 — Bồng Sơn – Дананг</name>
+      <description>225 км; 7–8 ч; QL1 / Võ Chí Công / прибрежные дороги. 08:00. Quảng Ngãi — обед и топливо, Tam Thanh — остановка. CT01 исключить; при закрытом побережье вернуться на QL1.</description>
+      <Placemark>
+        <name>День 4 • 225 км • СХЕМА (не дорожный трек)</name>
+        <description>225 км | 7–8 ч&lt;br&gt;QL1 / Võ Chí Công / прибрежные дороги&lt;br&gt;08:00. Quảng Ngãi — обед и топливо, Tam Thanh — остановка. CT01 исключить; при закрытом побережье вернуться на QL1.&lt;br&gt;&lt;b&gt;Google Maps (авто, только просмотр):&lt;/b&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Bong+Son%2C+Hoai+Nhon%2C+Vietnam&amp;amp;destination=Nui+Thanh%2C+Vietnam&amp;amp;waypoints=Sa+Huynh%2C+Vietnam%7CQuang+Ngai%2C+Vietnam%7CChau+O%2C+Binh+Son%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;1. Bong Son → Nui Thanh&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Nui+Thanh%2C+Vietnam&amp;amp;destination=Da+Nang%2C+Vietnam&amp;amp;waypoints=Tam+Thanh+mural+village%2C+Vietnam%7CCau+Cua+Dai%2C+Hoi+An%2C+Vietnam%7CCua+Dai+Beach%2C+Hoi+An%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;2. Nui Thanh → Da Nang&lt;/a&gt;&lt;br&gt;Открывать только как подсказку. Не следовать по линии; проверять знаки, покрытие и ограничения.</description>
+        <styleUrl>#day4</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>109.01772,14.43413,0 109.06581,14.67672,0 108.804,15.121,0 108.769,15.305,0 108.654,15.429,0 108.5477,15.5973,0 108.3753,15.8935,0 108.206,16.047,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>4.01 Bồng Sơn</name>
+        <description>День 4. Контрольная точка 1/8. Старт. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=14.43413%2C109.01772"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day4</styleUrl>
+        <Point>
+          <coordinates>109.0177200,14.4341300,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4.02 Sa Huỳnh</name>
+        <description>День 4. Контрольная точка 2/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=14.67672%2C109.06581"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day4</styleUrl>
+        <Point>
+          <coordinates>109.0658100,14.6767200,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4.03 Quảng Ngãi</name>
+        <description>День 4. Контрольная точка 3/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=15.121%2C108.804"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day4</styleUrl>
+        <Point>
+          <coordinates>108.8040000,15.1210000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4.04 Châu Ổ</name>
+        <description>День 4. Контрольная точка 4/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=15.305%2C108.769"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day4</styleUrl>
+        <Point>
+          <coordinates>108.7690000,15.3050000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4.05 Núi Thành</name>
+        <description>День 4. Контрольная точка 5/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=15.429%2C108.654"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day4</styleUrl>
+        <Point>
+          <coordinates>108.6540000,15.4290000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4.06 Tam Thanh</name>
+        <description>День 4. Контрольная точка 6/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=15.5973%2C108.5477"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day4</styleUrl>
+        <Point>
+          <coordinates>108.5477000,15.5973000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4.07 Cửa Đại / Хойан</name>
+        <description>День 4. Контрольная точка 7/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=15.8935%2C108.3753"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day4</styleUrl>
+        <Point>
+          <coordinates>108.3753000,15.8935000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4.08 Дананг</name>
+        <description>День 4. Контрольная точка 8/8. Финиш / ночёвка. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=16.047%2C108.206"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+        <styleUrl>#day4</styleUrl>
+        <Point>
+          <coordinates>108.2060000,16.0470000,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>05 — Достопримечательности (18)</name>
+      <Placemark>
+        <name>Д1 • Парк Madagui</name>
+        <description>День 1 · POI. Лесная природная зона; короткая остановка или прогулка. 15–30 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%D0%9F%D0%B0%D1%80%D0%BA+Madagui%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/W407601487"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>107.5780100,11.4233100,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д1 • Водопад Dambri (опционально)</name>
+        <description>День 1 · POI. Отдельный заезд около Bảo Lộc; не планировать в длинный перегон при задержке. 60–90 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4+Dambri%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/N3093994368"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>107.7429200,11.6419700,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д1 • Bảo Lộc — чайный и кофейный регион</name>
+        <description>День 1 · район. Обед/топливо, чайные плантации в окрестностях. Метка центра города, не конкретной плантации. 35–50 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=B%E1%BA%A3o+L%E1%BB%99c%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>107.7698000,11.5258000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д1 • Nam Ban — пагода Linh Ẩn / водопад Thác Voi</name>
+        <description>День 1 · район. Метка района. Точное место уточнить поиском по названию. Лучше выбрать одну остановку. 20–40 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=Nam+Ban%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/15492852"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>108.3372700,11.8246700,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д1 • Tà Nung — горные пейзажи</name>
+        <description>День 1 · район. Панорамы и серпантины DT725. Останавливайтесь только в безопасном кармане. 10–15 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=T%C3%A0+Nung%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>108.3587000,11.9156000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д2 • Đại Lãnh — бухта и пляж</name>
+        <description>День 2 · район. Перерыв перед старым перевалом. Метка района. 20–30 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%C4%90%E1%BA%A1i+L%C3%A3nh%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>109.3586000,12.8268000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д2 • Vũng Rô — бухта</name>
+        <description>День 2 · район. Рыбацкие лодки и панорамы; стоянка только на публичной дороге. 15–25 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=V%C5%A9ng+R%C3%B4%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>109.4143000,12.8712500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д2 • Bãi Môn — пляж</name>
+        <description>День 2 · POI. Оставить скутер на разрешённой парковке, идти пешком. 20–30 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=B%C3%A3i+M%C3%B4n%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/W160203374"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>109.4519100,12.8969500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д2 • Mũi Điện — мыс и маяк</name>
+        <description>День 2 · район. Метка района подъезда к мысу, не проезд к маяку; пеший осмотр 45–75 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=M%C5%A9i+%C4%90i%E1%BB%87n%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://paivietnam.vn/en/locations/all-locations/mui-dien-bai-mon-1184"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>109.4516670,12.8966670,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д3 • Ô Loan — вид на лагуну</name>
+        <description>День 3 · POI. Смотровая точка на лагуну. 10–15 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%C3%94+Loan%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/N11779827836"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>109.2513600,13.2685700,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д3 • Gành Đá Đĩa — базальтовые колонны</name>
+        <description>День 3 · POI. Главная природная остановка. Парковка у входа; не выезжать на скалы. 45–60 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=G%C3%A0nh+%C4%90%C3%A1+%C4%90%C4%A9a%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/W1229067977"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>109.2936300,13.3541900,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д3 • Bãi Xép — рыбацкая деревня</name>
+        <description>День 3 · POI. Пляж к югу от Куинёна; заезд только по разрешённым улицам. 15–25 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=B%C3%A3i+X%C3%A9p%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://swimfinder.net/places/bai-xep-quy-nhon/"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>109.2313080,13.6846256,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д3 • Куинён — остановка на обед</name>
+        <description>День 3 · район. Городская остановка, набережная по желанию; затем едем дальше. 40–60 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%D0%9A%D1%83%D0%B8%D0%BD%D1%91%D0%BD%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>109.2190000,13.7820000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д3 • Đề Gi — гавань</name>
+        <description>День 3 · POI. Виды на гавань; парковаться на общественной дороге, не на причале. 15–25 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%C4%90%E1%BB%81+Gi%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/vi/W1545968701"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>109.2038300,14.1260400,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д4 • Sa Huỳnh — соляные поля</name>
+        <description>День 4 · POI. Вид на соляные поля; активная добыча в декабре не гарантирована. 15–25 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=Sa+Hu%E1%BB%B3nh%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/W1183443590"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>109.0662400,14.6884500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д4 • Tam Thanh — расписная деревня</name>
+        <description>День 4 · POI. Муралы на домах, осмотр пешком. 30–45 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=Tam+Thanh%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://nextbylocal.com/stories/tam-thanh-mural-village"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>108.5477000,15.5973000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д4 • Cửa Đại — пляж</name>
+        <description>День 4 · POI. Берег и море, короткая остановка. 15–20 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=C%E1%BB%ADa+%C4%90%E1%BA%A1i%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/N5403993021"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>108.3572300,15.9031900,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Д4 • Хойан — старый город (опционально)</name>
+        <description>День 4 · POI. Лучше отдельная прогулка, ограничения в пешеходных зонах. 1–3 ч.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%D0%A5%D0%BE%D0%B9%D0%B0%D0%BD%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/N4601279489"&gt;Источник координат/описания&lt;/a&gt;</description>
+        <styleUrl>#poi</styleUrl>
+        <Point>
+          <coordinates>108.3286600,15.8771300,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

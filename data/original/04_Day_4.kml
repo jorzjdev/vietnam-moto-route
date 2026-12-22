@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>04 — Bồng Sơn – Дананг</name>
+    <description>Четыре этапа, 1060 км по прежнему автомобильному расчёту. Линии — условные связи контрольных точек GPX V4, НЕ дорожный трек и НЕ инструкция движения. Местные запреты, закрытия, знаки и фактический проезд проверить на месте. 21.12.2026.</description>
+    <Style id="day4">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bfb57828</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="warn">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bf2530d9</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Placemark>
+      <name>День 4 • 225 км • СХЕМА (не дорожный трек)</name>
+      <description>225 км | 7–8 ч&lt;br&gt;QL1 / Võ Chí Công / прибрежные дороги&lt;br&gt;08:00. Quảng Ngãi — обед и топливо, Tam Thanh — остановка. CT01 исключить; при закрытом побережье вернуться на QL1.&lt;br&gt;&lt;b&gt;Google Maps (авто, только просмотр):&lt;/b&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Bong+Son%2C+Hoai+Nhon%2C+Vietnam&amp;amp;destination=Nui+Thanh%2C+Vietnam&amp;amp;waypoints=Sa+Huynh%2C+Vietnam%7CQuang+Ngai%2C+Vietnam%7CChau+O%2C+Binh+Son%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;1. Bong Son → Nui Thanh&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Nui+Thanh%2C+Vietnam&amp;amp;destination=Da+Nang%2C+Vietnam&amp;amp;waypoints=Tam+Thanh+mural+village%2C+Vietnam%7CCau+Cua+Dai%2C+Hoi+An%2C+Vietnam%7CCua+Dai+Beach%2C+Hoi+An%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;2. Nui Thanh → Da Nang&lt;/a&gt;&lt;br&gt;Открывать только как подсказку. Не следовать по линии; проверять знаки, покрытие и ограничения.</description>
+      <styleUrl>#day4</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>109.01772,14.43413,0 109.06581,14.67672,0 108.804,15.121,0 108.769,15.305,0 108.654,15.429,0 108.5477,15.5973,0 108.3753,15.8935,0 108.206,16.047,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>4.01 Bồng Sơn</name>
+      <description>День 4. Контрольная точка 1/8. Старт. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=14.43413%2C109.01772"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day4</styleUrl>
+      <Point>
+        <coordinates>109.0177200,14.4341300,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>4.02 Sa Huỳnh</name>
+      <description>День 4. Контрольная точка 2/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=14.67672%2C109.06581"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day4</styleUrl>
+      <Point>
+        <coordinates>109.0658100,14.6767200,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>4.03 Quảng Ngãi</name>
+      <description>День 4. Контрольная точка 3/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=15.121%2C108.804"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day4</styleUrl>
+      <Point>
+        <coordinates>108.8040000,15.1210000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>4.04 Châu Ổ</name>
+      <description>День 4. Контрольная точка 4/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=15.305%2C108.769"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day4</styleUrl>
+      <Point>
+        <coordinates>108.7690000,15.3050000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>4.05 Núi Thành</name>
+      <description>День 4. Контрольная точка 5/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=15.429%2C108.654"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day4</styleUrl>
+      <Point>
+        <coordinates>108.6540000,15.4290000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>4.06 Tam Thanh</name>
+      <description>День 4. Контрольная точка 6/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=15.5973%2C108.5477"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day4</styleUrl>
+      <Point>
+        <coordinates>108.5477000,15.5973000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>4.07 Cửa Đại / Хойан</name>
+      <description>День 4. Контрольная точка 7/8. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=15.8935%2C108.3753"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day4</styleUrl>
+      <Point>
+        <coordinates>108.3753000,15.8935000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>4.08 Дананг</name>
+      <description>День 4. Контрольная точка 8/8. Финиш / ночёвка. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=16.047%2C108.206"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day4</styleUrl>
+      <Point>
+        <coordinates>108.2060000,16.0470000,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

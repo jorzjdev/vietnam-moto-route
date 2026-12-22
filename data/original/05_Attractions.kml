@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>05 — Достопримечательности</name>
+    <description>18 остановок. Точки POI или приблизительные районы; в местах без проезда оставляйте скутер на разрешённой парковке.</description>
+    <Style id="poi">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/purple-stars.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bfad448e</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Placemark>
+      <name>Д1 • Парк Madagui</name>
+      <description>День 1 · POI. Лесная природная зона; короткая остановка или прогулка. 15–30 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%D0%9F%D0%B0%D1%80%D0%BA+Madagui%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/W407601487"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>107.5780100,11.4233100,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д1 • Водопад Dambri (опционально)</name>
+      <description>День 1 · POI. Отдельный заезд около Bảo Lộc; не планировать в длинный перегон при задержке. 60–90 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4+Dambri%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/N3093994368"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>107.7429200,11.6419700,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д1 • Bảo Lộc — чайный и кофейный регион</name>
+      <description>День 1 · район. Обед/топливо, чайные плантации в окрестностях. Метка центра города, не конкретной плантации. 35–50 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=B%E1%BA%A3o+L%E1%BB%99c%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>107.7698000,11.5258000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д1 • Nam Ban — пагода Linh Ẩn / водопад Thác Voi</name>
+      <description>День 1 · район. Метка района. Точное место уточнить поиском по названию. Лучше выбрать одну остановку. 20–40 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=Nam+Ban%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/15492852"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>108.3372700,11.8246700,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д1 • Tà Nung — горные пейзажи</name>
+      <description>День 1 · район. Панорамы и серпантины DT725. Останавливайтесь только в безопасном кармане. 10–15 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=T%C3%A0+Nung%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>108.3587000,11.9156000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д2 • Đại Lãnh — бухта и пляж</name>
+      <description>День 2 · район. Перерыв перед старым перевалом. Метка района. 20–30 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%C4%90%E1%BA%A1i+L%C3%A3nh%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>109.3586000,12.8268000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д2 • Vũng Rô — бухта</name>
+      <description>День 2 · район. Рыбацкие лодки и панорамы; стоянка только на публичной дороге. 15–25 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=V%C5%A9ng+R%C3%B4%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>109.4143000,12.8712500,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д2 • Bãi Môn — пляж</name>
+      <description>День 2 · POI. Оставить скутер на разрешённой парковке, идти пешком. 20–30 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=B%C3%A3i+M%C3%B4n%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/W160203374"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>109.4519100,12.8969500,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д2 • Mũi Điện — мыс и маяк</name>
+      <description>День 2 · район. Метка района подъезда к мысу, не проезд к маяку; пеший осмотр 45–75 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=M%C5%A9i+%C4%90i%E1%BB%87n%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://paivietnam.vn/en/locations/all-locations/mui-dien-bai-mon-1184"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>109.4516670,12.8966670,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д3 • Ô Loan — вид на лагуну</name>
+      <description>День 3 · POI. Смотровая точка на лагуну. 10–15 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%C3%94+Loan%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/N11779827836"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>109.2513600,13.2685700,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д3 • Gành Đá Đĩa — базальтовые колонны</name>
+      <description>День 3 · POI. Главная природная остановка. Парковка у входа; не выезжать на скалы. 45–60 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=G%C3%A0nh+%C4%90%C3%A1+%C4%90%C4%A9a%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/W1229067977"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>109.2936300,13.3541900,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д3 • Bãi Xép — рыбацкая деревня</name>
+      <description>День 3 · POI. Пляж к югу от Куинёна; заезд только по разрешённым улицам. 15–25 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=B%C3%A3i+X%C3%A9p%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://swimfinder.net/places/bai-xep-quy-nhon/"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>109.2313080,13.6846256,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д3 • Куинён — остановка на обед</name>
+      <description>День 3 · район. Городская остановка, набережная по желанию; затем едем дальше. 40–60 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%D0%9A%D1%83%D0%B8%D0%BD%D1%91%D0%BD%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>109.2190000,13.7820000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д3 • Đề Gi — гавань</name>
+      <description>День 3 · POI. Виды на гавань; парковаться на общественной дороге, не на причале. 15–25 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%C4%90%E1%BB%81+Gi%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/vi/W1545968701"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>109.2038300,14.1260400,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д4 • Sa Huỳnh — соляные поля</name>
+      <description>День 4 · POI. Вид на соляные поля; активная добыча в декабре не гарантирована. 15–25 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=Sa+Hu%E1%BB%B3nh%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/W1183443590"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>109.0662400,14.6884500,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д4 • Tam Thanh — расписная деревня</name>
+      <description>День 4 · POI. Муралы на домах, осмотр пешком. 30–45 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=Tam+Thanh%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://nextbylocal.com/stories/tam-thanh-mural-village"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>108.5477000,15.5973000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д4 • Cửa Đại — пляж</name>
+      <description>День 4 · POI. Берег и море, короткая остановка. 15–20 мин.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=C%E1%BB%ADa+%C4%90%E1%BA%A1i%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/N5403993021"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>108.3572300,15.9031900,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Д4 • Хойан — старый город (опционально)</name>
+      <description>День 4 · POI. Лучше отдельная прогулка, ограничения в пешеходных зонах. 1–3 ч.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=%D0%A5%D0%BE%D0%B9%D0%B0%D0%BD%2C+Vietnam"&gt;Найти место в Google Maps&lt;/a&gt;&lt;br&gt;&lt;a href="https://mapcarta.com/N4601279489"&gt;Источник координат/описания&lt;/a&gt;</description>
+      <styleUrl>#poi</styleUrl>
+      <Point>
+        <coordinates>108.3286600,15.8771300,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

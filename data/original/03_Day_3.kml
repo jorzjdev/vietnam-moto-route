@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>03 — Туихоа – Bồng Sơn</name>
+    <description>Четыре этапа, 1060 км по прежнему автомобильному расчёту. Линии — условные связи контрольных точек GPX V4, НЕ дорожный трек и НЕ инструкция движения. Местные запреты, закрытия, знаки и фактический проезд проверить на месте. 21.12.2026.</description>
+    <Style id="day3">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bf428924</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="warn">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>bf2530d9</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Placemark>
+      <name>День 3 • 206 км • СХЕМА (не дорожный трек)</name>
+      <description>206 км | 7–8 ч&lt;br&gt;QL1D / DT639 / QL1&lt;br&gt;07:30–08:00. Через Куинён, Cát Tiến, Đề Gi. DT639 — только открытые участки; новый Lộ Diêu открыт 15.10.2026. При камнепадах или ремонте вернуться на QL1. Избегать Cù Mông.&lt;br&gt;&lt;b&gt;Google Maps (авто, только просмотр):&lt;/b&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Tuy+Hoa%2C+Vietnam&amp;amp;destination=Song+Cau%2C+Vietnam&amp;amp;waypoints=Dam+O+Loan%2C+Vietnam%7CGanh+Da+Dia%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;1. Tuy Hoa → Song Cau&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Song+Cau%2C+Vietnam&amp;amp;destination=Quy+Nhon%2C+Vietnam&amp;amp;waypoints=Xuan+Hai%2C+Song+Cau%2C+Vietnam%7CBai+Xep%2C+Ghenh+Rang%2C+Quy+Nhon%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;2. Song Cau → Quy Nhon&lt;/a&gt;&lt;br&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;origin=Quy+Nhon%2C+Vietnam&amp;amp;destination=Bong+Son%2C+Hoai+Nhon%2C+Vietnam&amp;amp;waypoints=Cat+Tien%2C+Phu+Cat%2C+Vietnam%7CCang+De+Gi%2C+Phu+Cat%2C+Vietnam%7CDeo+Lo+Dieu%2C+Hoai+Nhon%2C+Vietnam&amp;amp;travelmode=driving&amp;amp;avoid=highways%2Cferries"&gt;3. Quy Nhon → Bong Son&lt;/a&gt;&lt;br&gt;Открывать только как подсказку. Не следовать по линии; проверять знаки, покрытие и ограничения.</description>
+      <styleUrl>#day3</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>109.3222,13.09691,0 109.289,13.28,0 109.294089,13.357058,0 109.22,13.45,0 109.24361111111111,13.569444444444445,0 109.22472222222223,13.655833333333334,0 109.231308,13.6846256,0 109.219,13.782,0 109.2236,13.9498,0 109.20383,14.12604,0 109.01772,14.43413,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>3.01 Туихоа</name>
+      <description>День 3. Контрольная точка 1/11. Старт. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.09691%2C109.3222"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day3</styleUrl>
+      <Point>
+        <coordinates>109.3222000,13.0969100,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3.02 Ô Loan</name>
+      <description>День 3. Контрольная точка 2/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.28%2C109.289"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day3</styleUrl>
+      <Point>
+        <coordinates>109.2890000,13.2800000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3.03 Gành Đá Đĩa</name>
+      <description>День 3. Контрольная точка 3/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.357058%2C109.294089"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day3</styleUrl>
+      <Point>
+        <coordinates>109.2940890,13.3570580,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3.04 Sông Cầu</name>
+      <description>День 3. Контрольная точка 4/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.45%2C109.22"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day3</styleUrl>
+      <Point>
+        <coordinates>109.2200000,13.4500000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3.05 Xuân Hải (QL1D)</name>
+      <description>День 3. Контрольная точка 5/11. Проверить QL1D. Не ехать через тоннель Cù Mông.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.569444444444445%2C109.24361111111111"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#warn</styleUrl>
+      <Point>
+        <coordinates>109.2436111,13.5694444,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3.06 Bãi Rạng (QL1D)</name>
+      <description>День 3. Контрольная точка 6/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.655833333333334%2C109.22472222222223"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day3</styleUrl>
+      <Point>
+        <coordinates>109.2247222,13.6558333,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3.07 Bãi Xép</name>
+      <description>День 3. Контрольная точка 7/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.6846256%2C109.231308"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day3</styleUrl>
+      <Point>
+        <coordinates>109.2313080,13.6846256,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3.08 Куинён</name>
+      <description>День 3. Контрольная точка 8/11. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.782%2C109.219"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day3</styleUrl>
+      <Point>
+        <coordinates>109.2190000,13.7820000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3.09 Cát Tiến</name>
+      <description>День 3. Контрольная точка 9/11. На DT639 у Cát Tiến сообщалось о камнепадах и оползневом риске.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=13.9498%2C109.2236"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#warn</styleUrl>
+      <Point>
+        <coordinates>109.2236000,13.9498000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3.10 Đề Gi ⚠</name>
+      <description>День 3. Контрольная точка 10/11. Дорожные работы у Đề Gi; при непроезде использовать обычную QL1. Не заезжать на причал.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=14.12604%2C109.20383"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#warn</styleUrl>
+      <Point>
+        <coordinates>109.2038300,14.1260400,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3.11 Bồng Sơn</name>
+      <description>День 3. Контрольная точка 11/11. Финиш / ночёвка. Координаты контрольной точки из GPX V4 ориентировочные. Выбирать разрешённую асфальтированную дорогу.&lt;br&gt;&lt;a href="https://www.google.com/maps/search/?api=1&amp;amp;query=14.43413%2C109.01772"&gt;Открыть точку Google Maps&lt;/a&gt;</description>
+      <styleUrl>#day3</styleUrl>
+      <Point>
+        <coordinates>109.0177200,14.4341300,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
