@@ -487,6 +487,46 @@
             "track_point": 4925,
             "km": 198.9
           }
+        ],
+        "notes": [
+          {
+            "point": 11,
+            "name": "Cổ Mã",
+            "text": "Держитесь старой дороги через перевал. В тоннель не въезжайте.",
+            "sources": [
+              {
+                "label": "VTV9 · 19.03.2026",
+                "url": "https://vtv9.vtv.vn/alo-v9-1932026-nguy-co-mat-an-toan-do-thieu-he-thong-chieu-sang"
+              },
+              {
+                "label": "Đại Lãnh · 08.2026",
+                "url": "https://baokhanhhoa.vn/tin-top/202608/xa-dai-lanh-chu-dong-ung-pho-thien-tai-nam-2026-d870e9c/"
+              }
+            ]
+          },
+          {
+            "point": 13,
+            "name": "Đèo Cả",
+            "text": "Держитесь старой дороги через перевал. В тоннель не въезжайте.",
+            "sources": [
+              {
+                "label": "Phú Yên · 07.02.2018",
+                "url": "https://phuyen.baodaklak.vn/141/195618/trung-chuyen-xe-may-qua-ham-duong-bo-deo-ca.html"
+              },
+              {
+                "label": "Đắk Lắk · 07.07.2026",
+                "url": "https://baodaklak.vn/kinh-te/202607/bat-cap-duong-gom-cao-toc-qua-thon-hao-sonxa-hoa-xuan-deb780c/"
+              },
+              {
+                "label": "Береговая дорога · 29.10.2026",
+                "url": "https://vnexpress.net/dai-lo-doc-bien-dak-lak-5137984.html"
+              },
+              {
+                "label": "Мост Hùng Vương · Vietnam Airlines",
+                "url": "https://www.vietnamairlines.com/vn/vi/plan-book/travel/travel-guide/mui-dien"
+              }
+            ]
+          }
         ]
       }
     },
@@ -849,48 +889,6 @@
           {
             "label": "Предупреждение в исходном плане дня 2",
             "url": "#map-2"
-          }
-        ]
-      },
-      {
-        "day": 2,
-        "point": 11,
-        "level": "ban",
-        "title": "Тоннель Cổ Mã",
-        "text": "На скутере в тоннель нельзя. До развилки подтвердите проезд по старому перевалу до Đại Lãnh. При закрытии остановитесь.",
-        "sources": [
-          {
-            "label": "VTV9 · 19.03.2026",
-            "url": "https://vtv9.vtv.vn/alo-v9-1932026-nguy-co-mat-an-toan-do-thieu-he-thong-chieu-sang"
-          },
-          {
-            "label": "Đại Lãnh · 08.2026",
-            "url": "https://baokhanhhoa.vn/tin-top/202608/xa-dai-lanh-chu-dong-ung-pho-thien-tai-nam-2026-d870e9c/"
-          }
-        ]
-      },
-      {
-        "day": 2,
-        "point": 13,
-        "level": "ban",
-        "title": "Тоннель Đèo Cả",
-        "text": "В тоннель своим ходом нельзя. Подтвердите открытие старого перевала. Далее трек идёт к Vũng Rô и Mũi Điện. На дороге у мыса публичная часть заканчивается.",
-        "sources": [
-          {
-            "label": "Phú Yên · 07.02.2018",
-            "url": "https://phuyen.baodaklak.vn/141/195618/trung-chuyen-xe-may-qua-ham-duong-bo-deo-ca.html"
-          },
-          {
-            "label": "Đắk Lắk · 07.07.2026",
-            "url": "https://baodaklak.vn/kinh-te/202607/bat-cap-duong-gom-cao-toc-qua-thon-hao-sonxa-hoa-xuan-deb780c/"
-          },
-          {
-            "label": "Береговая дорога · 29.10.2026",
-            "url": "https://vnexpress.net/dai-lo-doc-bien-dak-lak-5137984.html"
-          },
-          {
-            "label": "Мост Hùng Vương · Vietnam Airlines",
-            "url": "https://www.vietnamairlines.com/vn/vi/plan-book/travel/travel-guide/mui-dien"
           }
         ]
       },
